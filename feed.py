@@ -13,7 +13,6 @@ from __future__ import annotations
 
 import datetime as dt
 import json
-import os
 import pathlib
 import re
 import sys
@@ -69,24 +68,29 @@ def _job_lists(value):
 
 
 def parse_arbeitsagentur(payload: dict) -> list[dict]:
+    """Versteht die Antworten der Schnittstellenversionen v6 (ergebnisliste) und v4 (stellenangebote)."""
     items = []
     for jobs in _job_lists(payload):
         for job in jobs:
-            refnr = _first(job, "refnr", "referenznummer")
-            employer = job.get("arbeitgeber")
+            refnr = _first(job, "referenznummer", "refnr")
+            employer = job.get("firma") or job.get("arbeitgeber")
             if isinstance(employer, dict):
                 employer = _first(employer, "name", "arbeitgeberName")
-            place = job.get("arbeitsort") or (job.get("arbeitsorte") or [{}])[0]
+            places = job.get("stellenlokationen") or job.get("arbeitsorte") or [job.get("arbeitsort") or {}]
+            place = places[0] if places else {}
+            place = place.get("adresse", place) if isinstance(place, dict) else {}
+            start = job.get("eintrittszeitraum") or {}
+            jobs_text = " ".join([str(job.get("hauptberuf") or job.get("beruf") or "")] + [str(b) for b in job.get("alleBerufe") or []])
             items.append({
                 "id": f"ba-{refnr}",
                 "source": "Arbeitsagentur",
-                "company": employer or _first(job, "arbeitgeberName", default="Unbekannt"),
-                "title": _first(job, "titel", "stellenangebotsTitel", "beruf"),
-                "location": _first(place, "ort", "region") if isinstance(place, dict) else str(place),
-                "url": _first(job, "externeUrl", default=f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{refnr}"),
-                "published": str(_first(job, "aktuelleVeroeffentlichungsdatum", "veroeffentlichungsdatum", "modifikationsTimestamp"))[:10],
-                "start": str(job.get("eintrittsdatum") or "")[:10],
-                "text": " ".join(str(job.get(key) or "") for key in ("beruf", "titel")),
+                "company": employer or "Unbekannt",
+                "title": _first(job, "stellenangebotsTitel", "titel", "hauptberuf", "beruf"),
+                "location": _first(place, "ort", "region"),
+                "url": _first(job, "externeURL", "externeUrl", default=f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{refnr}"),
+                "published": str(_first(job, "datumErsteVeroeffentlichung", "aktuelleVeroeffentlichungsdatum", "veroeffentlichungsdatum"))[:10],
+                "start": str((start.get("von") if isinstance(start, dict) else "") or job.get("eintrittsdatum") or "")[:10],
+                "text": jobs_text,
                 "isInternshipSource": True,
             })
     return items
@@ -153,9 +157,6 @@ def collect(config: dict, fetcher=fetch) -> tuple[list[dict], list[dict]]:
             try:
                 payload = json.loads(fetcher(f"https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/{version}/jobs?{query}", {header: "jobboerse-jobsuche"}))
                 ba_endpoint["v"] = (version, header)
-                if os.environ.get("BA_SAMPLE") and not (ROOT / "ba-beispiel.json").exists():  # vorübergehend: Feldnamen der Schnittstelle prüfen
-                    sample = next(_job_lists(payload), [])[:2]
-                    (ROOT / "ba-beispiel.json").write_text(json.dumps({"version": version, "header": header, "topKeys": list(payload)[:20], "jobs": sample}, ensure_ascii=False, indent=1), encoding="utf-8")
                 return payload
             except urllib.error.HTTPError as error:
                 last = error

@@ -20,6 +20,10 @@ BA_V4 = {"stellenangebote": [
 ], "maxErgebnisse": "2"}
 BA_OTHER = {"ergebnis": {"jobs": [{"referenznummer": "10000-3", "stellenangebotsTitel": "Trainee Data Analytics",
                                    "arbeitgeber": {"name": "Trainee AG"}, "arbeitsorte": [{"ort": "Garching"}]}]}}
+BA_V6 = {"ergebnisliste": [{"stellenangebotsart": "PRAKTIKUM_TRAINEE", "stellenangebotsTitel": "Praktikant Strukturierung von Engineering-Daten für KI (w/m/x)",
+    "eintrittszeitraum": {"von": "2027-01-18"}, "stellenlokationen": [{"adresse": {"plz": "80809", "ort": "München"}}],
+    "datumErsteVeroeffentlichung": "2026-12-09", "hauptberuf": "Data Engineer", "alleBerufe": ["Data Engineer"],
+    "firma": "BMW AG", "referenznummer": "123-S"}], "maxErgebnisse": 1}
 GREENHOUSE = {"jobs": [
     {"id": 1, "title": "Intern Data Analytics (all genders)", "location": {"name": "Munich, Germany"}, "absolute_url": "https://x/1", "updated_at": "2026-12-02T10:00:00Z"},
     {"id": 2, "title": "Senior Data Engineer", "location": {"name": "Munich, Germany"}, "absolute_url": "https://x/2"},
@@ -46,6 +50,12 @@ class ParseTests(unittest.TestCase):
     def test_arbeitsagentur_other_shape(self):
         item = feed.parse_arbeitsagentur(BA_OTHER)[0]
         self.assertEqual((item["company"], item["title"], item["location"]), ("Trainee AG", "Trainee Data Analytics", "Garching"))
+
+    def test_arbeitsagentur_v6(self):
+        item = feed.parse_arbeitsagentur(BA_V6)[0]
+        self.assertEqual((item["id"], item["company"], item["location"], item["start"], item["published"]), ("ba-123-S", "BMW AG", "München", "2027-01-18", "2026-12-09"))
+        self.assertEqual(item["url"], "https://www.arbeitsagentur.de/jobsuche/jobdetail/123-S")
+        self.assertEqual(feed.score(item, CONFIG), ["fach", "praktikum", "muenchen"])
 
     def test_greenhouse(self):
         items = feed.parse_greenhouse(GREENHOUSE, "NavVis")
