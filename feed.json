@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-10T12:04:45+00:00",
+ "generated": "2026-12-10T12:17:04+00:00",
  "zielzeitraum": {
   "von": "2027-06-07",
   "bis": "2028-02-01"
@@ -61,6 +61,18 @@
    "lastSuccess": "2026-12-10",
    "new": 1,
    "relevant": 1
+  },
+  {
+   "name": "Greenhouse Capgemini",
+   "kind": "greenhouse",
+   "configured": true,
+   "ok": false,
+   "count": 0,
+   "error": "Quelle nicht erreichbar. Der nächste Lauf versucht es erneut.",
+   "detail": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "checkedAt": "2026-12-10",
+   "lastSuccess": "",
+   "new": 0
   },
   {
    "name": "Personio Idealworks",
