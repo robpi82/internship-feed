@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-10T11:55:11+00:00",
+ "generated": "2026-12-10T12:04:45+00:00",
  "zielzeitraum": {
   "von": "2027-06-07",
   "bis": "2028-02-01"
@@ -226,62 +226,6 @@
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-10",
    "active": true
-  },
-  {
-   "id": "personio-idealworks-585823",
-   "source": "Karriereseite Idealworks",
-   "sourceKey": "Personio Idealworks",
-   "company": "Idealworks",
-   "title": "Praktikum Corporate Strategy & Business Development (m/w/d) - ab 01.03.",
-   "location": "München",
-   "url": "https://idealworks.jobs.personio.de/job/585823",
-   "published": "2022-02-08",
-   "start": "",
-   "match": [
-    "fach",
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": false
-  },
-  {
-   "id": "gh-isaraerospace-4715001101",
-   "source": "Karriereseite Isar Aerospace",
-   "sourceKey": "Greenhouse Isar Aerospace",
-   "company": "Isar Aerospace",
-   "title": "Mitarbeiter interne Logistik (m/w/d)",
-   "location": "Parsdorf, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4715001101",
-   "published": "2025-11-28",
-   "start": "",
-   "match": [
-    "profil",
-    "praktikum"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": false
-  },
-  {
-   "id": "gh-isaraerospace-4714971101",
-   "source": "Karriereseite Isar Aerospace",
-   "sourceKey": "Greenhouse Isar Aerospace",
-   "company": "Isar Aerospace",
-   "title": "Internal Logistic Specialist (m/f/d)",
-   "location": "Parsdorf, Bavaria, Germany",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4714971101",
-   "published": "2025-11-28",
-   "start": "",
-   "match": [
-    "profil",
-    "praktikum"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": false
   }
  ]
 }
