@@ -29,6 +29,8 @@ jobs:
       - name: Stellen sammeln
         id: collect
         run: python feed.py
+        env:
+          BA_SAMPLE: "1"
       - name: Feed speichern
         if: success() || steps.collect.outcome == 'failure'
         run: |

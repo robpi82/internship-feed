@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import pathlib
 import re
 import sys
@@ -152,7 +153,7 @@ def collect(config: dict, fetcher=fetch) -> tuple[list[dict], list[dict]]:
             try:
                 payload = json.loads(fetcher(f"https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/{version}/jobs?{query}", {header: "jobboerse-jobsuche"}))
                 ba_endpoint["v"] = (version, header)
-                if not (ROOT / "ba-beispiel.json").exists():  # vorübergehend: Feldnamen der Schnittstelle prüfen
+                if os.environ.get("BA_SAMPLE") and not (ROOT / "ba-beispiel.json").exists():  # vorübergehend: Feldnamen der Schnittstelle prüfen
                     sample = next(_job_lists(payload), [])[:2]
                     (ROOT / "ba-beispiel.json").write_text(json.dumps({"version": version, "header": header, "topKeys": list(payload)[:20], "jobs": sample}, ensure_ascii=False, indent=1), encoding="utf-8")
                 return payload
