@@ -80,7 +80,8 @@ def parse_arbeitsagentur(payload: dict) -> list[dict]:
             place = places[0] if places else {}
             place = place.get("adresse", place) if isinstance(place, dict) else {}
             start = job.get("eintrittszeitraum") or {}
-            jobs_text = " ".join([str(job.get("hauptberuf") or job.get("beruf") or "")] + [str(b) for b in job.get("alleBerufe") or []])
+            # nur der Hauptberuf zählt; „alleBerufe“ ist oft sehr breit und bringt Fehltreffer
+            jobs_text = str(job.get("hauptberuf") or job.get("beruf") or "")
             items.append({
                 "id": f"ba-{refnr}",
                 "source": "Arbeitsagentur",

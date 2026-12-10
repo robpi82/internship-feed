@@ -4,7 +4,7 @@ Sucht jeden Morgen nach Praktikumsstellen im Raum München, die zur Umschulung a
 
 ## Quellen
 - Jobsuche der Bundesagentur für Arbeit, Angebotsart Praktikum/Trainee, 40 km um München. Die Schnittstelle ist nicht offiziell dokumentiert, sondern von [bundesAPI](https://github.com/bundesAPI/jobsuche-api) beschrieben. Ändert die Arbeitsagentur sie, meldet der Feed diese Quelle als fehlerhaft.
-- Karriereseiten auf Greenhouse (NavVis, Isar Aerospace) und Personio (Idealworks, Voltaro).
+- Karriereseiten auf Greenhouse (NavVis, Isar Aerospace) und Personio (Idealworks). Voltaro bietet keinen öffentlichen Personio-Feed an.
 
 ## Passung
 Jede Stelle bekommt 0 bis 5 Punkte, einen je erfülltem Kriterium. Erkannt wird das über Stichwörter in Titel und Beschreibung, daher ist es eine grobe Vorsortierung. In der App kannst du die Kriterien je Stelle anpassen.
