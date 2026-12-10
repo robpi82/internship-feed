@@ -133,6 +133,16 @@ class DedupeTests(unittest.TestCase):
         self.assertEqual(len(feed.dedupe([a, b])), 2)
 
 
+class MigrationTests(unittest.TestCase):
+    def test_v1_items_are_not_carried_over(self):
+        old = {"version": 1, "items": [{"id": "gh-celonis-1", "source": "x", "firstSeen": "2026-12-01", "lastSeen": "2026-12-09", "active": True, "match": []},
+                                        {"id": "gh-x-9", "source": "x", "sourceKey": "Greenhouse X", "firstSeen": "2026-12-01", "lastSeen": "2026-12-09", "active": True, "match": []}]}
+        found = tagged(feed.parse_greenhouse(GREENHOUSE, "Celonis"), "Greenhouse Celonis")
+        result = feed.merge(old, found, [{"name": "Greenhouse Celonis", "ok": True, "configured": True, "count": 3}], TEST_CONFIG, TODAY)
+        self.assertEqual([i["id"] for i in result["items"]], ["gh-celonis-1"])
+        self.assertEqual(result["items"][0]["firstSeen"], "2026-12-01", "Funddatum bleibt erhalten")
+
+
 class MergeTests(unittest.TestCase):
     def run_collect(self, fail=(), env=None):
         def fetcher(url, headers=None):
@@ -181,7 +191,7 @@ class MergeTests(unittest.TestCase):
         found, sources = self.run_collect()
         old_ba = {"id": "ba-1", "source": "Arbeitsagentur", "sources": [{"source": "Arbeitsagentur", "sourceName": "Arbeitsagentur", "sourceId": "1", "url": "u"}],
                   "lastSeen": "2026-12-09", "firstSeen": "2026-12-01", "active": True, "match": []}
-        first = feed.merge({"items": [old_ba]}, found, sources, TEST_CONFIG, TODAY)
+        first = feed.merge({"version": 2, "items": [old_ba]}, found, sources, TEST_CONFIG, TODAY)
         self.assertNotIn("ba-1", {i["id"] for i in first["items"]}, "abgeschaltete Quelle entfernt")
         self.assertTrue(all(s.get("new", 0) >= 0 for s in first["sources"]))
         adzuna_status = next(s for s in first["sources"] if s["name"] == "Adzuna")

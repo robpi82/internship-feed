@@ -480,8 +480,10 @@ def merge(previous: dict, found: list[dict], sources: list[dict], config: dict, 
         items[item["id"]] = item
 
     cutoff = (today - dt.timedelta(days=config["aufbewahrenTage"])).isoformat()
-    for item_key, item in old.items():
-        if item["id"] in items or item_key != item["id"] or item["lastSeen"] < cutoff:
+    # Ältere Formate (vor Version 2) liefern nur noch das Funddatum, ihre Treffer werden neu bewertet
+    carried = old if previous.get("version") == 2 else {}
+    for item_key, item in carried.items():
+        if item["id"] in items or item_key != item["id"] or item["lastSeen"] < cutoff or "sources" not in item:
             continue
         names = {m.get("sourceName", m["source"]) for m in item.get("sources", [])} or {item.get("sourceKey") or item.get("source")}
         if names and names <= disabled:
