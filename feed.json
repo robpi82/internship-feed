@@ -1,12 +1,11 @@
 {
  "version": 1,
- "generated": "2026-12-10T11:04:50+00:00",
+ "generated": "2026-12-10T11:06:41+00:00",
  "sources": [
   {
    "name": "Arbeitsagentur",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: No match found for request"
+   "ok": true,
+   "count": 306
   },
   {
    "name": "Greenhouse NavVis",
@@ -71,6 +70,1182 @@
    "active": true
   },
   {
+   "id": "ba-15986-REF299597H-5c2f4b7-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "PreMaster Logistik – Fokus Prozessoptimierung (w/m/div.)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF299597H-5c2f4b7-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1661645-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Automatisierung und Digitalisierung in der Logistik (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1661645-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1657972-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Distributionslogistik und Netzwerkanalyse (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657972-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1655926-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Digitalisierung Produktion und Logistik (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1655926-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-10001-1001592807-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikum Fachinformatiker für Anwendungsentwicklung (m/ w/ d) - München",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001592807-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum",
+    "umschulung"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-10001-1000828820-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikum als Fachinformatiker Fachrichtung Daten- und Prozessanalyse (m/ w/ d) in München",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000828820-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum",
+    "umschulung"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-20506-3117-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant:in (m/w/d) im Bereich KI Anwendungen im Angebotsprozess",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-3117-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-20208-f88d40297323e2ee39d-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant (m/w/d) Media-Management & KI-Automatisierung / Media",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-f88d40297323e2ee39d-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-20208-77d4ec45a4ff83707fb-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant (m/w/d) Social Media & Marketing Analytics / Media",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-77d4ec45a4ff83707fb-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-15794-469944_48992-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant AI & Data Strategy (m/w/d)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-469944_48992-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-14340-498698431-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant (m/w/d) Digitalisierung & Automatisierung HR-Prozesse",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14340-498698431-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-13892-3150828_4097208-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Werkstudent / Praktikant - PowerPlatforms & Process Optimization (w/m/d)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13892-3150828_4097208-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-13635-5722f889_JB5307048-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Intern Operatives Controlling & Data (m/w/d)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-5722f889_JB5307048-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-13635-2292a758_JB5303470-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant (all genders) Datamanagement – Fokus Social Selling",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-2292a758_JB5303470-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-13635-0cce5faa_JB5303468-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant (all genders) Social Selling, Data & CRM – Gestalte die Digitalisierung unseres Vertriebs",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-0cce5faa_JB5303468-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-13348-1659066-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikum im Bereich Prozess- und Providermanagement",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1659066-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-13348-1657025-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikum im Bereich Strategische Projekte",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1657025-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12951-27f8a136-7efe-42bd--S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikum Digitalisierung & Prozessmanagement SAP AI (all genders)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-27f8a136-7efe-42bd--S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1662554-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Digitalisierung und Prozessautomatisierung in der Fahrzeugentwicklung (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662554-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1662550-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Data Analytics und Customer Insights in der Fahrzeugentwicklung (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662550-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1662539-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Strukturierung von Engineering-Daten für KI (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662539-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1662146-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Prozessoptimierung in der Fahrzeugendmontage (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662146-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1662143-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Performance Data & Analytics im internationalen Vertrieb (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662143-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1661553-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Entwicklung Doppelkupplungsgetriebe und Datenanalyse (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1661553-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1660741-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Data Analytics & Financial Steering (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1660741-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1660288-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant AI-gestützte Anforderungsanalyse Shop Floor (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1660288-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1660279-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant IT Programm- und Netzwerkplanung Analytics & AI (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1660279-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1659207-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Digitalisierung und IT-Anwendungen in der Hardwarebudgetplanung (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1659207-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1658870-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant GenAI, Digitalisierung und KI-Agenten (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1658870-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1658425-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Data Analytics und Prozessoptimierung (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1658425-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1657975-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Studienabschlussarbeit im Bereich Digitalisierung, KI & Projektmanagement (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657975-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1657973-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Künstliche Intelligenz und Datenmanagement (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657973-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1657971-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Distributionslogistik und Fahrzeugtransporte (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657971-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1657969-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Distributionslogistik und Kostensteuerung (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657969-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1657055-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Automatisierung, Data Analytics & AI im Finance (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657055-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1657050-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant automatisierte Fahrfunktionen - Human Factors & Datenanalyse (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657050-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1656856-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Feldanalyse und Analyse Special Cases in Werkstoff- und Verfahrensanalytik (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1656856-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1656297-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Change Management, Digitalisierung & Künstliche Intelligenz (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1656297-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1656290-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Recruitingprozesse & Digitalisierung (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1656290-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1656285-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Digitalisierung & IT im Qualitätsmanagement (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1656285-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1655936-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Organisationsentwicklung und Prozessmanagement (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1655936-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1655450-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Organisationsentwicklung und Prozessmanagement (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1655450-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1655444-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Transportlogistik, Transport- und Netzwerkplanung Europa (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1655444-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1654000-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Logistikplanung für die Innenausstattung (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1654000-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1653999-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Digitale Prozessentwicklung mit Microsoft Power Platform (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1653999-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1652198-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Anforderungs- & Änderungsmanagement Entwicklungsprozesse Hochvoltspeicher (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652198-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1652197-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Qualitätsmanagement Fahrzeugdistribution KI und Analytics (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652197-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1652196-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Software Entwicklung in der Logistikplanung (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652196-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1652090-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Data Driven Corporate Strategy (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652090-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1651726-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Digitalisierung (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1651726-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1649309-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Fahrzeugfunktionen und Datenanalyse (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1649309-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1648895-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Digitalisierung und Agentic AI in der Produktion (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1648895-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1648893-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Robotik und Logistiksimulation (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1648893-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1646058-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Softwareentwicklung und Full-Stack Webentwicklung (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1646058-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1643502-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Halbleiter Strategie und Datenanalyse (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1643502-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1643479-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Intern Robot Learning for Assembly Automation (f/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1643479-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12462-1642009-1-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant Fahrzeugsicherheit mit Schwerpunkt Datenanalyse und Künstliche Intelligenz (w/m/x)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1642009-1-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-12117-YF-52789-YF-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Volontär Datenjournalismus, Fokus Wahlen (m/w/d)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12117-YF-52789-YF-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-11858-SDE-136718-STA-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikum Bereich Digitalisierung, Kommunikation (m/w/d)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-136718-STA-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-10001-1004092035-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Wirtschaftsinformatiker (m/w/d) im Bereich Business Analyse für den Berufseinstieg",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092035-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-10001-1004058268-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikant / Werkstudent Digitalisierung und Innovation Public Services (m/w/d)",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004058268-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-10001-1004005945-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Analog Design Automation and Functional Verification Intern (m/f/d) #200686117",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004005945-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-10001-1004005799-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Internship - Software Engineering - AI-Augmented Static Code Analysis (m/f/d) #200687209",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004005799-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-10001-1003396765-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praktikum Informatik (m/ w/ d) - München",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003396765-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "ba-10001-1003244939-S",
+   "source": "Arbeitsagentur",
+   "sourceKey": "Arbeitsagentur",
+   "company": "Unbekannt",
+   "title": "Praxissemester Fachinformatik (m/ w/ d) - München",
+   "location": "",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003244939-S",
+   "published": "",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
    "id": "gh-isaraerospace-4715001101",
    "source": "Karriereseite Isar Aerospace",
    "sourceKey": "Greenhouse Isar Aerospace",
@@ -86,7 +1261,7 @@
    ],
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-10",
-   "active": true
+   "active": false
   },
   {
    "id": "gh-isaraerospace-4714971101",
@@ -104,7 +1279,7 @@
    ],
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-10",
-   "active": true
+   "active": false
   }
  ]
 }
