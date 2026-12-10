@@ -2,25 +2,145 @@
   "ort": "München",
   "umkreisKm": 40,
   "arbeitsagentur": {
-    "suchbegriffe": ["Daten", "Data", "Datenanalyse", "Prozess", "Business Intelligence", "Informatik", "Fachinformatiker", "GIS", "Geoinformatik", "Python", "SQL", "Digitalisierung"]
+    "suchbegriffe": [
+      "Daten",
+      "Data",
+      "Datenanalyse",
+      "Prozess",
+      "Business Intelligence",
+      "Informatik",
+      "Fachinformatiker",
+      "GIS",
+      "Geoinformatik",
+      "Python",
+      "SQL",
+      "Digitalisierung"
+    ]
   },
   "greenhouse": [
-    {"firma": "NavVis", "token": "navvis"},
-    {"firma": "Isar Aerospace", "token": "isaraerospace"}
+    {
+      "firma": "NavVis",
+      "token": "navvis"
+    },
+    {
+      "firma": "Isar Aerospace",
+      "token": "isaraerospace"
+    }
   ],
   "personio": [
-    {"firma": "Idealworks", "slug": "idealworks"},
-    {"firma": "Voltaro", "slug": "voltaro"}
+    {
+      "firma": "Idealworks",
+      "slug": "idealworks"
+    },
+    {
+      "firma": "Voltaro",
+      "slug": "voltaro"
+    }
   ],
-  "praktikumWoerter": ["praktik", "intern", "internship", "praxissemester"],
-  "ausschliessen": ["schülerpraktikum", "schulpraktikum", "ferienjob", "freiwilliges soziales"],
-  "nurMitPraktikumWort": ["werkstudent", "working student", "trainee"],
-  "orteRaumMuenchen": ["münchen", "munich", "muenchen", "garching", "unterföhring", "ismaning", "ottobrunn", "taufkirchen", "gilching", "oberpfaffenhofen", "weßling", "wessling", "holzkirchen", "parsdorf", "haar", "unterschleißheim", "freising", "dachau", "fürstenfeldbruck", "starnberg", "neubiberg", "oberhaching", "feldkirchen", "aschheim", "germering", "planegg", "martinsried", "kirchheim", "grünwald", "pullach", "kranzberg", "hallbergmoos", "erding"],
+  "praktikumWoerter": [
+    "praktik",
+    "intern\\b",
+    "internship",
+    "praxissemester"
+  ],
+  "ausschliessen": [
+    "schülerpraktikum",
+    "schulpraktikum",
+    "ferienjob",
+    "freiwilliges soziales"
+  ],
+  "nurMitPraktikumWort": [
+    "werkstudent",
+    "working student",
+    "trainee"
+  ],
+  "orteRaumMuenchen": [
+    "münchen",
+    "munich",
+    "muenchen",
+    "garching",
+    "unterföhring",
+    "ismaning",
+    "ottobrunn",
+    "taufkirchen",
+    "gilching",
+    "oberpfaffenhofen",
+    "weßling",
+    "wessling",
+    "holzkirchen",
+    "parsdorf",
+    "haar",
+    "unterschleißheim",
+    "freising",
+    "dachau",
+    "fürstenfeldbruck",
+    "starnberg",
+    "neubiberg",
+    "oberhaching",
+    "feldkirchen",
+    "aschheim",
+    "germering",
+    "planegg",
+    "martinsried",
+    "kirchheim",
+    "grünwald",
+    "pullach",
+    "kranzberg",
+    "hallbergmoos",
+    "erding"
+  ],
   "kriterien": {
-    "fach": ["daten", "data", "analys", "analyt", "prozess", "process", "business intelligence", " bi ", "reporting", "dashboard", "sql", "python", "informatik", "digitalisierung", "automatisierung", "automation", "power bi", "tableau", "etl", "datenbank", "database", "fachinformatiker"],
-    "profil": ["gis", "geo", "karto", "fernerkundung", "remote sensing", "mapping", "satellit", "vermessung", "webentwicklung", "web development", "frontend", "react", "javascript", "typescript"],
-    "umschulung": ["umschul", "fachinformatiker", "ihk", "daten- und prozessanalyse"],
-    "muenchen": ["münchen", "munich", "muenchen"]
+    "fach": [
+      "daten",
+      "data",
+      "analys",
+      "analyt",
+      "prozess",
+      "process",
+      "business intelligence",
+      " bi ",
+      "reporting",
+      "dashboard",
+      "sql",
+      "python",
+      "informatik",
+      "digitalisierung",
+      "automatisierung",
+      "automation",
+      "power bi",
+      "tableau",
+      "etl",
+      "datenbank",
+      "database",
+      "fachinformatiker"
+    ],
+    "profil": [
+      "gis",
+      "geo",
+      "karto",
+      "fernerkundung",
+      "remote sensing",
+      "mapping",
+      "satellit",
+      "vermessung",
+      "webentwicklung",
+      "web development",
+      "frontend",
+      "react",
+      "javascript",
+      "typescript"
+    ],
+    "umschulung": [
+      "umschul",
+      "fachinformatiker",
+      "ihk",
+      "daten- und prozessanalyse"
+    ],
+    "muenchen": [
+      "münchen",
+      "munich",
+      "muenchen"
+    ]
   },
   "aufbewahrenTage": 45
 }

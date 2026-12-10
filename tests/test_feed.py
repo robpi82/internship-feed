@@ -25,6 +25,7 @@ GREENHOUSE = {"jobs": [
     {"id": 2, "title": "Senior Data Engineer", "location": {"name": "Munich, Germany"}, "absolute_url": "https://x/2"},
     {"id": 3, "title": "Intern GIS Mapping", "location": {"name": "Berlin"}, "absolute_url": "https://x/3"},
     {"id": 4, "title": "Working Student Product Analytics", "location": {"name": "Munich"}, "absolute_url": "https://x/4"},
+    {"id": 5, "title": "Mitarbeiter interne Logistik (m/w/d)", "location": {"name": "Parsdorf, Bavaria, Germany"}, "absolute_url": "https://x/5"},
 ]}
 PERSONIO = b"""<?xml version="1.0" encoding="UTF-8"?>
 <workzag-jobs><position><id>42</id><office>M\xc3\xbcnchen</office><department>Data</department>
@@ -68,6 +69,7 @@ class SelectionTests(unittest.TestCase):
         self.assertFalse(feed.relevant(gh[1], CONFIG), "kein Praktikum")
         self.assertFalse(feed.relevant(gh[2], CONFIG), "nicht im Raum München")
         self.assertFalse(feed.relevant(gh[3], CONFIG), "nur Werkstudium")
+        self.assertFalse(feed.relevant(gh[4], CONFIG), "„interne“ ist kein Praktikum")
         self.assertFalse(feed.relevant(feed.parse_arbeitsagentur(BA_OTHER)[0], CONFIG), "Trainee ohne Praktikum")
         self.assertTrue(feed.relevant(feed.parse_personio(PERSONIO, "Voltaro", "voltaro")[0], CONFIG))
 
@@ -114,7 +116,11 @@ class CollectTests(unittest.TestCase):
         def fetcher(url, headers=None):
             calls.append(url)
             if "arbeitsagentur" in url:
-                raise urllib.error.URLError("down")
+                if "/v6/" in url:
+                    raise urllib.error.HTTPError(url, 403, "No match", {}, io.BytesIO())
+                return json.dumps(BA_V4).encode()
+            if "jobs.personio.de" in url:
+                raise urllib.error.HTTPError(url, 404, "nf", {}, io.BytesIO())
             if url.startswith("https://boards-api.greenhouse.io/"):
                 raise urllib.error.HTTPError(url, 404, "nf", {}, io.BytesIO())
             if "greenhouse" in url:
@@ -123,7 +129,9 @@ class CollectTests(unittest.TestCase):
 
         found, sources = feed.collect(CONFIG, fetcher)
         status = {s["name"]: s["ok"] for s in sources}
-        self.assertFalse(status["Arbeitsagentur"])
+        self.assertTrue(status["Arbeitsagentur"], "Rückfall auf v4")
+        self.assertTrue(any("/v4/" in c for c in calls))
+        self.assertTrue(any("jobs.personio.com" in c for c in calls), "Rückfall auf .com")
         self.assertTrue(status["Greenhouse NavVis"])
         self.assertTrue(all(status[f"Personio {b['firma']}"] for b in CONFIG["personio"]))
         self.assertTrue(any("boards-api.eu.greenhouse.io" in c for c in calls))

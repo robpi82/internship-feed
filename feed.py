@@ -14,6 +14,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import pathlib
+import re
 import sys
 import time
 import urllib.error
@@ -141,12 +142,27 @@ def collect(config: dict, fetcher=fetch) -> tuple[list[dict], list[dict]]:
         except Exception as error:  # eine Quelle darf ausfallen
             sources.append({"name": name, "ok": False, "count": 0, "error": f"{type(error).__name__}: {error}"[:200]})
 
+    ba_endpoint = {}
+
+    def ba_get(query):
+        """Probiert die bekannten Varianten der Schnittstelle und merkt sich die erste, die antwortet."""
+        variants = [ba_endpoint["v"]] if ba_endpoint else [(v, h) for v in ("v6", "v4") for h in ("X-API-Key", "X-API-KEY")]
+        last = None
+        for version, header in variants:
+            try:
+                payload = json.loads(fetcher(f"https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/{version}/jobs?{query}", {header: "jobboerse-jobsuche"}))
+                ba_endpoint["v"] = (version, header)
+                return payload
+            except urllib.error.HTTPError as error:
+                last = error
+        raise last
+
     def arbeitsagentur():
         items = {}
         for term in config["arbeitsagentur"]["suchbegriffe"]:
             for page in (1, 2):
                 query = urllib.parse.urlencode({"angebotsart": 34, "was": term, "wo": config["ort"], "umkreis": config["umkreisKm"], "page": page, "size": 100, "pav": "false"})
-                payload = json.loads(fetcher(f"https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?{query}", {"X-API-Key": "jobboerse-jobsuche"}))
+                payload = ba_get(query)
                 batch = parse_arbeitsagentur(payload)
                 items.update({item["id"]: item for item in batch})
                 if len(batch) < 100:
@@ -166,15 +182,24 @@ def collect(config: dict, fetcher=fetch) -> tuple[list[dict], list[dict]]:
             return []
         run(f"Greenhouse {board['firma']}", greenhouse)
     for board in config["personio"]:
-        run(f"Personio {board['firma']}", lambda board=board: parse_personio(fetcher(f"https://{board['slug']}.jobs.personio.de/xml?language=de"), board["firma"], board["slug"]))
+        def personio(board=board):
+            for domain in ("jobs.personio.de", "jobs.personio.com"):
+                try:
+                    return parse_personio(fetcher(f"https://{board['slug']}.{domain}/xml?language=de"), board["firma"], board["slug"])
+                except urllib.error.HTTPError as error:
+                    if error.code != 404 or domain.endswith(".com"):
+                        raise
+            return []
+        run(f"Personio {board['firma']}", personio)
     return found, sources
 
 
 # ---------- Auswahl und Punkte ----------
 
 def _has(text: str, words) -> bool:
+    """Stichwörter sind reguläre Ausdrücke, z. B. „intern\\b“ trifft „Intern“, aber nicht „interne“."""
     padded = f" {text.lower()} "
-    return any(word in padded for word in words)
+    return any(re.search(word, padded) for word in words)
 
 
 def relevant(item: dict, config: dict) -> bool:
