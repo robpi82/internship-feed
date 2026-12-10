@@ -49,6 +49,11 @@
         "firma": "Celonis",
         "token": "celonis",
         "host": "boards-api.greenhouse.io"
+      },
+      {
+        "firma": "Capgemini",
+        "token": "capgeminideutschlandgmbh",
+        "host": "boards-api.eu.greenhouse.io"
       }
     ],
     "ashby": [],

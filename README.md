@@ -9,7 +9,7 @@ Die App selbst ist statisch und speichert im Browser. Abrufe mit Zugangsdaten un
 | Quelle | Art | Stand |
 |---|---|---|
 | Adzuna | allgemeine Stellensuche (API) | braucht `ADZUNA_APP_ID` und `ADZUNA_APP_KEY`, sonst „Nicht eingerichtet“ |
-| Greenhouse | Firmenboards NavVis, Isar Aerospace, Celonis | live geprüft |
+| Greenhouse | Firmenboards NavVis, Isar Aerospace, Celonis, Capgemini (EU-Board) | live geprüft |
 | Personio | XML-Feeds Idealworks, OroraTech, MaibornWolff | live geprüft (OroraTech und MaibornWolff derzeit ohne Stellen) |
 | Personio Voltaro | XML-Feed | nicht vorhanden (404), wird als Fehler angezeigt |
 | Ashby | öffentliche Boards | Adapter fertig, bisher kein Board eines Arbeitgebers aus der Liste gefunden |
