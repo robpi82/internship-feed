@@ -1,6 +1,110 @@
 {
  "version": 1,
- "generated": null,
- "sources": [],
- "items": []
+ "generated": "2026-12-10T11:04:50+00:00",
+ "sources": [
+  {
+   "name": "Arbeitsagentur",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: No match found for request"
+  },
+  {
+   "name": "Greenhouse NavVis",
+   "ok": true,
+   "count": 25
+  },
+  {
+   "name": "Greenhouse Isar Aerospace",
+   "ok": true,
+   "count": 142
+  },
+  {
+   "name": "Personio Idealworks",
+   "ok": true,
+   "count": 11
+  },
+  {
+   "name": "Personio Voltaro",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
+ "items": [
+  {
+   "id": "personio-idealworks-585823",
+   "source": "Karriereseite Idealworks",
+   "sourceKey": "Personio Idealworks",
+   "company": "Idealworks",
+   "title": "Praktikum Corporate Strategy & Business Development (m/w/d) - ab 01.03.",
+   "location": "München",
+   "url": "https://idealworks.jobs.personio.de/job/585823",
+   "published": "2022-02-08",
+   "start": "",
+   "match": [
+    "fach",
+    "profil",
+    "praktikum",
+    "muenchen"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "personio-idealworks-2863187",
+   "source": "Karriereseite Idealworks",
+   "sourceKey": "Personio Idealworks",
+   "company": "Idealworks",
+   "title": "Praktikum Data Analytics (m/w/d)",
+   "location": "München",
+   "url": "https://idealworks.jobs.personio.de/job/2863187",
+   "published": "2026-10-27",
+   "start": "",
+   "match": [
+    "fach",
+    "praktikum",
+    "muenchen"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "gh-isaraerospace-4715001101",
+   "source": "Karriereseite Isar Aerospace",
+   "sourceKey": "Greenhouse Isar Aerospace",
+   "company": "Isar Aerospace",
+   "title": "Mitarbeiter interne Logistik (m/w/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4715001101",
+   "published": "2025-11-28",
+   "start": "",
+   "match": [
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "gh-isaraerospace-4714971101",
+   "source": "Karriereseite Isar Aerospace",
+   "sourceKey": "Greenhouse Isar Aerospace",
+   "company": "Isar Aerospace",
+   "title": "Internal Logistic Specialist (m/f/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4714971101",
+   "published": "2025-11-28",
+   "start": "",
+   "match": [
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  }
+ ]
 }
