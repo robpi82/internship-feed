@@ -1,0 +1,29 @@
+name: Quellen prüfen
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [probe.py]
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python probe.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add probe.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Quellenprüfung"
+          git pull --rebase -q
+          git push
