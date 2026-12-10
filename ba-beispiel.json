@@ -1,0 +1,32 @@
+{
+ "version": "v4",
+ "header": "X-API-Key",
+ "topKeys": [
+  "stellenangebote",
+  "maxErgebnisse"
+ ],
+ "jobs": [
+  {
+   "beruf": "Fachinformatiker/in - Daten- und Prozessanalyse",
+   "titel": "Praktikum Datenanalyse (m/w/d)",
+   "refnr": "10000-1",
+   "arbeitsort": {
+    "plz": "80331",
+    "ort": "München",
+    "region": "Bayern"
+   },
+   "arbeitgeber": "Beispiel AG",
+   "aktuelleVeroeffentlichungsdatum": "2026-12-01",
+   "eintrittsdatum": "2027-06-01"
+  },
+  {
+   "beruf": "Kaufmann/-frau",
+   "titel": "Schülerpraktikum Büro",
+   "refnr": "10000-2",
+   "arbeitsort": {
+    "ort": "Dachau"
+   },
+   "arbeitgeber": "Büro GmbH"
+  }
+ ]
+}
