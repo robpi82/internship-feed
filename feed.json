@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-10T12:17:04+00:00",
+ "generated": "2026-12-10T12:18:22+00:00",
  "zielzeitraum": {
   "von": "2027-06-07",
   "bis": "2028-02-01"
@@ -66,13 +66,12 @@
    "name": "Greenhouse Capgemini",
    "kind": "greenhouse",
    "configured": true,
-   "ok": false,
-   "count": 0,
-   "error": "Quelle nicht erreichbar. Der nächste Lauf versucht es erneut.",
-   "detail": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "ok": true,
+   "count": 127,
    "checkedAt": "2026-12-10",
-   "lastSuccess": "",
-   "new": 0
+   "lastSuccess": "2026-12-10",
+   "new": 2,
+   "relevant": 2
   },
   {
    "name": "Personio Idealworks",
@@ -194,6 +193,87 @@
    "period": "klaeren",
    "periodNote": "Beginn nicht angegeben.",
    "reason": "Thema: Datenanalyse, Process Mining, Data Science; in München.",
+   "match": [
+    "fach",
+    "praktikum",
+    "muenchen"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "gh-capgemini-4613422101",
+   "company": "Capgemini",
+   "role": "Praktikant*in - Data Science / Analytics / GenAI (w/m/d)",
+   "location": "Berlin, Frankfurt am Main, Hamburg, Köln, München, Stuttgart",
+   "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4613422101",
+   "deadline": "",
+   "start": "",
+   "duration": "3 Monate",
+   "published": "2025-07-02",
+   "source": "Greenhouse Capgemini",
+   "sourceId": "4613422101",
+   "sources": [
+    {
+     "source": "Greenhouse Capgemini",
+     "sourceName": "Greenhouse Capgemini",
+     "sourceId": "4613422101",
+     "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4613422101"
+    }
+   ],
+   "topics": [
+    "Datenanalyse",
+    "Data Engineering",
+    "Data Science"
+   ],
+   "skills": [
+    "Python",
+    "SQL"
+   ],
+   "admission": "studium",
+   "period": "klaeren",
+   "periodNote": "Beginn nicht angegeben.",
+   "reason": "Thema: Datenanalyse, Data Engineering, Data Science; passt zu Python, SQL; in München.",
+   "match": [
+    "fach",
+    "praktikum",
+    "muenchen"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "gh-capgemini-4103854101",
+   "company": "Capgemini",
+   "role": "Praktikant*in / Werkstudent*in in der Strategie- und Managementberatung (w/m/d)",
+   "location": "Berlin, Frankfurt am Main, Hamburg, Köln, München, Stuttgart",
+   "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4103854101",
+   "deadline": "",
+   "start": "",
+   "duration": "3–6 Monate",
+   "published": "2022-12-07",
+   "source": "Greenhouse Capgemini",
+   "sourceId": "4103854101",
+   "sources": [
+    {
+     "source": "Greenhouse Capgemini",
+     "sourceName": "Greenhouse Capgemini",
+     "sourceId": "4103854101",
+     "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4103854101"
+    }
+   ],
+   "topics": [
+    "Datenanalyse",
+    "Business Intelligence",
+    "Data Science"
+   ],
+   "skills": [],
+   "admission": "klaeren",
+   "period": "klaeren",
+   "periodNote": "Beginn nicht angegeben.",
+   "reason": "Thema: Datenanalyse, Business Intelligence, Data Science; in München.",
    "match": [
     "fach",
     "praktikum",
