@@ -1,0 +1,1168 @@
+{
+ "found": {
+  "Idealworks": {
+   "personio:idealworks": {
+    "ok": true,
+    "domain": "jobs.personio.de",
+    "jobs": 11,
+    "sample": [
+     [
+      "Customer Reliability Engineer (m/f/d)",
+      "München"
+     ],
+     [
+      "Fachkraft für Lagerlogistik (m/w/d)",
+      "München"
+     ],
+     [
+      "Montage- und Servicetechniker (m/w/d) Robotik",
+      "München"
+     ],
+     [
+      "Praktikum Corporate Strategy & Business Development (m/w/d) - ab 01.03.",
+      "München"
+     ]
+    ]
+   }
+  },
+  "Esri Deutschland": {
+   "greenhouse:esri": {
+    "ok": true,
+    "host": "boards-api.greenhouse.io",
+    "name": "Esri",
+    "jobs": 449,
+    "sample": [
+     [
+      "Accessibility Web Developer II – ArcGIS Enterprise",
+      "Redlands, CA"
+     ],
+     [
+      "Accessibility Web Developer II – ArcGIS Enterprise",
+      "Vienna, Virginia, United States"
+     ],
+     [
+      "Accountant I - Revenue",
+      "Redlands, CA"
+     ],
+     [
+      "Accountant I - Revenue",
+      "Vienna, Virginia, United States"
+     ]
+    ]
+   }
+  },
+  "Celonis": {
+   "greenhouse:celonis": {
+    "ok": true,
+    "host": "boards-api.greenhouse.io",
+    "name": "Celonis",
+    "jobs": 244,
+    "sample": [
+     [
+      "Account Executive - Cross Industries",
+      "Remote, Switzerland"
+     ],
+     [
+      "Account Executive - Cross Industries",
+      "Zürich, Switzerland"
+     ],
+     [
+      "Account Executive - Energy",
+      "Remote, US, Texas"
+     ],
+     [
+      "Account Executive - Federal",
+      "Remote, US, Washington DC"
+     ]
+    ]
+   }
+  },
+  "OroraTech": {
+   "personio:ororatech": {
+    "ok": true,
+    "domain": "jobs.personio.de",
+    "jobs": 0,
+    "sample": []
+   }
+  },
+  "MaibornWolff": {
+   "personio:maibornwolff": {
+    "ok": true,
+    "domain": "jobs.personio.de",
+    "jobs": 0,
+    "sample": []
+   }
+  },
+  "Isar Aerospace": {
+   "greenhouse:isaraerospace": {
+    "ok": true,
+    "host": "boards-api.greenhouse.io",
+    "name": "Isar Aerospace SE",
+    "jobs": 142,
+    "sample": [
+     [
+      "12 months internship - Propulsion Test Engineer (m/f/d)",
+      "Kiruna, Norrbotten, Sweden"
+     ],
+     [
+      "Account Manager Defense (f/m/d)",
+      "Parsdorf, Bavaria, Germany"
+     ],
+     [
+      "Additive Manufacturing Operator (m/f/d)",
+      "Parsdorf, Bavaria, Germany"
+     ],
+     [
+      "AIT Technician",
+      "Kiruna, Norrbotten, Sweden"
+     ]
+    ]
+   }
+  },
+  "NavVis": {
+   "greenhouse:navvis": {
+    "ok": true,
+    "host": "boards-api.greenhouse.io",
+    "name": "NavVis",
+    "jobs": 25,
+    "sample": [
+     [
+      "Account Executive",
+      "Arizona Remote (NavVis Inc.); Colorado Remote (NavVis Inc.); New Mexico Remote (NavVis Inc.); Utah Remote (NavVis Inc.); Wyoming Remote (NavVis Inc.)"
+     ],
+     [
+      "Business Development Specialist",
+      "Munich Hybrid (NavVis GmbH)"
+     ],
+     [
+      "Business Development Specialist - Nordics (F/M/D)",
+      "Denmark Remote (Remote); Norway Remote (Remote); Sweden Remote (Remote)"
+     ],
+     [
+      "Business Intelligence Analyst (F/M/D)",
+      "Munich Hybrid (NavVis GmbH)"
+     ]
+    ]
+   }
+  }
+ },
+ "all": {
+  "360 Consulting": {
+   "greenhouse:360consulting": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:360consulting": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:360consulting": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "GAF Geospatial": {
+   "greenhouse:gaf": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:gaf": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:gaf": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:gafag": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:gafag": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:gafag": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "WIGeoGIS": {
+   "greenhouse:wigeogis": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:wigeogis": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:wigeogis": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Idealworks": {
+   "greenhouse:idealworks": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:idealworks": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:idealworks": {
+    "ok": true,
+    "domain": "jobs.personio.de",
+    "jobs": 11,
+    "sample": [
+     [
+      "Customer Reliability Engineer (m/f/d)",
+      "München"
+     ],
+     [
+      "Fachkraft für Lagerlogistik (m/w/d)",
+      "München"
+     ],
+     [
+      "Montage- und Servicetechniker (m/w/d) Robotik",
+      "München"
+     ],
+     [
+      "Praktikum Corporate Strategy & Business Development (m/w/d) - ab 01.03.",
+      "München"
+     ]
+    ]
+   }
+  },
+  "processand": {
+   "greenhouse:processand": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:processand": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:processand": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Esri Deutschland": {
+   "greenhouse:esrideutschland": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:esrideutschland": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:esrideutschland": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:esri": {
+    "ok": true,
+    "host": "boards-api.greenhouse.io",
+    "name": "Esri",
+    "jobs": 449,
+    "sample": [
+     [
+      "Accessibility Web Developer II – ArcGIS Enterprise",
+      "Redlands, CA"
+     ],
+     [
+      "Accessibility Web Developer II – ArcGIS Enterprise",
+      "Vienna, Virginia, United States"
+     ],
+     [
+      "Accountant I - Revenue",
+      "Redlands, CA"
+     ],
+     [
+      "Accountant I - Revenue",
+      "Vienna, Virginia, United States"
+     ]
+    ]
+   },
+   "ashby:esri": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:esri": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "European Space Imaging": {
+   "greenhouse:euspaceimaging": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:euspaceimaging": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:euspaceimaging": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:europeanspaceimaging": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:europeanspaceimaging": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:europeanspaceimaging": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Celonis": {
+   "greenhouse:celonis": {
+    "ok": true,
+    "host": "boards-api.greenhouse.io",
+    "name": "Celonis",
+    "jobs": 244,
+    "sample": [
+     [
+      "Account Executive - Cross Industries",
+      "Remote, Switzerland"
+     ],
+     [
+      "Account Executive - Cross Industries",
+      "Zürich, Switzerland"
+     ],
+     [
+      "Account Executive - Energy",
+      "Remote, US, Texas"
+     ],
+     [
+      "Account Executive - Federal",
+      "Remote, US, Washington DC"
+     ]
+    ]
+   },
+   "ashby:celonis": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:celonis": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Alexander Thamm": {
+   "greenhouse:alexanderthamm": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:alexanderthamm": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:alexanderthamm": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:at": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:at": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:at": {
+    "ok": false,
+    "error": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  "BMW Group": {
+   "greenhouse:bmwgroup": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:bmwgroup": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:bmwgroup": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:bmw": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:bmw": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:bmw": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "OroraTech": {
+   "greenhouse:ororatech": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:ororatech": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:ororatech": {
+    "ok": true,
+    "domain": "jobs.personio.de",
+    "jobs": 0,
+    "sample": []
+   }
+  },
+  "Airbus": {
+   "greenhouse:airbus": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:airbus": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:airbus": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "IABG": {
+   "greenhouse:iabg": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:iabg": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:iabg": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Vokal + Partner": {
+   "greenhouse:vokal": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:vokal": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:vokal": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "DLR": {
+   "greenhouse:dlr": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:dlr": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:dlr": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Stadtwerke München": {
+   "greenhouse:swm": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:swm": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:swm": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "bayernets": {
+   "greenhouse:bayernets": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:bayernets": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:bayernets": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Bayernwerk": {
+   "greenhouse:bayernwerk": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:bayernwerk": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:bayernwerk": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "MVV": {
+   "greenhouse:mvv": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:mvv": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:mvv": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "valantic": {
+   "greenhouse:valantic": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:valantic": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:valantic": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "MaibornWolff": {
+   "greenhouse:maibornwolff": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:maibornwolff": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:maibornwolff": {
+    "ok": true,
+    "domain": "jobs.personio.de",
+    "jobs": 0,
+    "sample": []
+   }
+  },
+  "iteratec": {
+   "greenhouse:iteratec": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:iteratec": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:iteratec": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "inovex": {
+   "greenhouse:inovex": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:inovex": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:inovex": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "msg": {
+   "greenhouse:msg": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:msg": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:msg": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:msggroup": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:msggroup": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:msggroup": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Reply": {
+   "greenhouse:reply": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:reply": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:reply": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Sulzer": {
+   "greenhouse:sulzer": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:sulzer": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:sulzer": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "MVI Group": {
+   "greenhouse:mvigroup": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:mvigroup": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:mvigroup": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:mvi": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:mvi": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:mvi": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "deerstreet": {
+   "greenhouse:deerstreet": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:deerstreet": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:deerstreet": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Voltaro": {
+   "greenhouse:voltaro": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:voltaro": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:voltaro": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Accenture": {
+   "greenhouse:accenture": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:accenture": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:accenture": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Capgemini": {
+   "greenhouse:capgemini": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:capgemini": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:capgemini": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Deloitte": {
+   "greenhouse:deloitte": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:deloitte": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:deloitte": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "PwC": {
+   "greenhouse:pwc": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:pwc": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:pwc": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "KPMG": {
+   "greenhouse:kpmg": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:kpmg": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:kpmg": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Siemens": {
+   "greenhouse:siemens": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:siemens": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:siemens": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "MAN Truck & Bus": {
+   "greenhouse:man": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:man": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:man": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:mantruckandbus": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:mantruckandbus": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:mantruckandbus": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Infineon": {
+   "greenhouse:infineon": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:infineon": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:infineon": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "MTU Aero Engines": {
+   "greenhouse:mtu": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:mtu": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:mtu": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:mtuaeroengines": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:mtuaeroengines": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:mtuaeroengines": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Rohde & Schwarz": {
+   "greenhouse:rohdeschwarz": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:rohdeschwarz": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:rohdeschwarz": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Isar Aerospace": {
+   "greenhouse:isaraerospace": {
+    "ok": true,
+    "host": "boards-api.greenhouse.io",
+    "name": "Isar Aerospace SE",
+    "jobs": 142,
+    "sample": [
+     [
+      "12 months internship - Propulsion Test Engineer (m/f/d)",
+      "Kiruna, Norrbotten, Sweden"
+     ],
+     [
+      "Account Manager Defense (f/m/d)",
+      "Parsdorf, Bavaria, Germany"
+     ],
+     [
+      "Additive Manufacturing Operator (m/f/d)",
+      "Parsdorf, Bavaria, Germany"
+     ],
+     [
+      "AIT Technician",
+      "Kiruna, Norrbotten, Sweden"
+     ]
+    ]
+   },
+   "ashby:isaraerospace": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:isaraerospace": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Flughafen München": {
+   "greenhouse:munichairport": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:munichairport": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:munichairport": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Lufthansa Group": {
+   "greenhouse:lufthansa": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:lufthansa": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:lufthansa": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "ADAC": {
+   "greenhouse:adac": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:adac": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:adac": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Allianz": {
+   "greenhouse:allianz": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:allianz": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:allianz": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Munich Re": {
+   "greenhouse:munichre": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:munichre": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:munichre": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "MEAG": {
+   "greenhouse:meag": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:meag": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:meag": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Paulaner": {
+   "greenhouse:paulaner": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:paulaner": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:paulaner": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "BONAGO": {
+   "greenhouse:bonago": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:bonago": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:bonago": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "SKOPOS GROUP": {
+   "greenhouse:skopos": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:skopos": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:skopos": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:skoposgroup": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:skoposgroup": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:skoposgroup": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "NavVis": {
+   "greenhouse:navvis": {
+    "ok": true,
+    "host": "boards-api.greenhouse.io",
+    "name": "NavVis",
+    "jobs": 25,
+    "sample": [
+     [
+      "Account Executive",
+      "Arizona Remote (NavVis Inc.); Colorado Remote (NavVis Inc.); New Mexico Remote (NavVis Inc.); Utah Remote (NavVis Inc.); Wyoming Remote (NavVis Inc.)"
+     ],
+     [
+      "Business Development Specialist",
+      "Munich Hybrid (NavVis GmbH)"
+     ],
+     [
+      "Business Development Specialist - Nordics (F/M/D)",
+      "Denmark Remote (Remote); Norway Remote (Remote); Sweden Remote (Remote)"
+     ],
+     [
+      "Business Intelligence Analyst (F/M/D)",
+      "Munich Hybrid (NavVis GmbH)"
+     ]
+    ]
+   },
+   "ashby:navvis": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:navvis": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Quantum-Systems": {
+   "greenhouse:quantumsystems": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:quantumsystems": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:quantumsystems": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:quantum-systems": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:quantum-systems": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:quantum-systems": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "3D Mapping Solutions": {
+   "greenhouse:3dmapping": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:3dmapping": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:3dmapping": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "greenhouse:3d-mapping": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:3d-mapping": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:3d-mapping": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "LDBV": {
+   "greenhouse:ldbv": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:ldbv": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:ldbv": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "IBM": {
+   "greenhouse:ibm": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:ibm": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:ibm": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  },
+  "Fraunhofer": {
+   "greenhouse:fraunhofer": {
+    "ok": false,
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+   },
+   "ashby:fraunhofer": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   },
+   "personio:fraunhofer": {
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+   }
+  }
+ }
+}
