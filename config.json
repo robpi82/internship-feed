@@ -53,7 +53,7 @@
       {
         "firma": "Capgemini",
         "token": "capgeminideutschlandgmbh",
-        "host": "boards-api.eu.greenhouse.io"
+        "host": "boards-api.greenhouse.io"
       }
     ],
     "ashby": [],
