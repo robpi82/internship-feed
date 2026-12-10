@@ -1,29 +1,232 @@
 {
- "version": 1,
- "generated": "2026-12-10T11:13:29+00:00",
+ "version": 2,
+ "generated": "2026-12-10T11:55:11+00:00",
+ "zielzeitraum": {
+  "von": "2027-06-07",
+  "bis": "2028-02-01"
+ },
  "sources": [
   {
+   "name": "Adzuna",
+   "kind": "adzuna",
+   "configured": false,
+   "ok": false,
+   "count": 0,
+   "error": "Nicht eingerichtet: ADZUNA_APP_ID und ADZUNA_APP_KEY fehlen.",
+   "checkedAt": "2026-12-10",
+   "lastSuccess": "",
+   "new": 0
+  },
+  {
    "name": "Arbeitsagentur",
-   "ok": true,
-   "count": 306
+   "kind": "arbeitsagentur",
+   "configured": false,
+   "ok": false,
+   "count": 0,
+   "disabled": true,
+   "error": "Deaktiviert: Nur mit offiziell freigegebenem Zugang und geklärter Nutzung einschalten.",
+   "checkedAt": "2026-12-10",
+   "lastSuccess": "",
+   "new": 0
   },
   {
    "name": "Greenhouse NavVis",
+   "kind": "greenhouse",
+   "configured": true,
    "ok": true,
-   "count": 25
+   "count": 25,
+   "checkedAt": "2026-12-10",
+   "lastSuccess": "2026-12-10",
+   "new": 0,
+   "relevant": 0
   },
   {
    "name": "Greenhouse Isar Aerospace",
+   "kind": "greenhouse",
+   "configured": true,
    "ok": true,
-   "count": 142
+   "count": 141,
+   "checkedAt": "2026-12-10",
+   "lastSuccess": "2026-12-10",
+   "new": 1,
+   "relevant": 1
+  },
+  {
+   "name": "Greenhouse Celonis",
+   "kind": "greenhouse",
+   "configured": true,
+   "ok": true,
+   "count": 244,
+   "checkedAt": "2026-12-10",
+   "lastSuccess": "2026-12-10",
+   "new": 1,
+   "relevant": 1
   },
   {
    "name": "Personio Idealworks",
+   "kind": "personio",
+   "configured": true,
    "ok": true,
-   "count": 11
+   "count": 11,
+   "checkedAt": "2026-12-10",
+   "lastSuccess": "2026-12-10",
+   "new": 1,
+   "relevant": 1
+  },
+  {
+   "name": "Personio OroraTech",
+   "kind": "personio",
+   "configured": true,
+   "ok": true,
+   "count": 0,
+   "checkedAt": "2026-12-10",
+   "lastSuccess": "2026-12-10",
+   "new": 0,
+   "relevant": 0
+  },
+  {
+   "name": "Personio MaibornWolff",
+   "kind": "personio",
+   "configured": true,
+   "ok": true,
+   "count": 0,
+   "checkedAt": "2026-12-10",
+   "lastSuccess": "2026-12-10",
+   "new": 0,
+   "relevant": 0
+  },
+  {
+   "name": "Personio Voltaro",
+   "kind": "personio",
+   "configured": true,
+   "ok": false,
+   "count": 0,
+   "error": "Kein öffentlicher Feed gefunden (404).",
+   "detail": "HTTPError: HTTP Error 404: Not Found",
+   "checkedAt": "2026-12-10",
+   "lastSuccess": "",
+   "new": 0
   }
  ],
  "items": [
+  {
+   "id": "personio-idealworks-2863187",
+   "company": "Idealworks",
+   "role": "Praktikum Data Analytics (m/w/d)",
+   "location": "München",
+   "url": "https://idealworks.jobs.personio.de/job/2863187",
+   "deadline": "",
+   "start": "",
+   "duration": "",
+   "published": "2026-10-27",
+   "source": "Personio Idealworks",
+   "sourceId": "idealworks-2863187",
+   "sources": [
+    {
+     "source": "Personio Idealworks",
+     "sourceName": "Personio Idealworks",
+     "sourceId": "idealworks-2863187",
+     "url": "https://idealworks.jobs.personio.de/job/2863187"
+    }
+   ],
+   "topics": [
+    "Datenanalyse",
+    "Data Engineering",
+    "Data Science"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "Datenbanken"
+   ],
+   "admission": "klaeren",
+   "period": "klaeren",
+   "periodNote": "Beginn und Dauer nicht angegeben.",
+   "reason": "Thema: Datenanalyse, Data Engineering, Data Science; passt zu Python, SQL, Datenbanken; in München.",
+   "match": [
+    "fach",
+    "praktikum",
+    "muenchen"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "gh-celonis-8156989003",
+   "company": "Celonis",
+   "role": "Intern Strategic Program Management",
+   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003",
+   "deadline": "",
+   "start": "",
+   "duration": "24 Wochen",
+   "published": "2026-11-03",
+   "source": "Greenhouse Celonis",
+   "sourceId": "8156989003",
+   "sources": [
+    {
+     "source": "Greenhouse Celonis",
+     "sourceName": "Greenhouse Celonis",
+     "sourceId": "8156989003",
+     "url": "https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003"
+    }
+   ],
+   "topics": [
+    "Datenanalyse",
+    "Process Mining",
+    "Data Science"
+   ],
+   "skills": [],
+   "admission": "studium",
+   "period": "klaeren",
+   "periodNote": "Beginn nicht angegeben.",
+   "reason": "Thema: Datenanalyse, Process Mining, Data Science; in München.",
+   "match": [
+    "fach",
+    "praktikum",
+    "muenchen"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
+  {
+   "id": "gh-isaraerospace-5045068101",
+   "company": "Isar Aerospace",
+   "role": "Intern/Working Student Flight Safety (f/m/d)",
+   "location": "Parsdorf, Bavaria, Germany",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5045068101",
+   "deadline": "",
+   "start": "",
+   "duration": "",
+   "published": "2026-11-27",
+   "source": "Greenhouse Isar Aerospace",
+   "sourceId": "5045068101",
+   "sources": [
+    {
+     "source": "Greenhouse Isar Aerospace",
+     "sourceName": "Greenhouse Isar Aerospace",
+     "sourceId": "5045068101",
+     "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5045068101"
+    }
+   ],
+   "topics": [
+    "Fernerkundung"
+   ],
+   "skills": [],
+   "admission": "studium",
+   "period": "klaeren",
+   "periodNote": "Beginn und Dauer nicht angegeben.",
+   "reason": "Thema: Fernerkundung.",
+   "match": [
+    "profil",
+    "praktikum"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": true
+  },
   {
    "id": "personio-idealworks-585823",
    "source": "Karriereseite Idealworks",
@@ -42,1891 +245,7 @@
    ],
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-15986-REF299597H-5c2f4b7-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "Robert Bosch GmbH",
-   "title": "PreMaster Logistik – Fokus Prozessoptimierung (w/m/div.)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF299597H-5c2f4b7-S",
-   "published": "2026-10-28",
-   "start": "2027-03-01",
-   "match": [
-    "fach",
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1661645-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Automatisierung und Digitalisierung in der Logistik (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1661645-1-S",
-   "published": "2026-12-07",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1657972-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Distributionslogistik und Netzwerkanalyse (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657972-1-S",
-   "published": "2026-11-26",
-   "start": "2027-03-01",
-   "match": [
-    "fach",
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1655926-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Digitalisierung Produktion und Logistik (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1655926-1-S",
-   "published": "2026-11-19",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1652196-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Software Entwicklung in der Logistikplanung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652196-1-S",
-   "published": "2026-11-09",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1646058-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Softwareentwicklung und Full-Stack Webentwicklung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1646058-1-S",
-   "published": "2026-10-21",
-   "start": "2026-11-23",
-   "match": [
-    "fach",
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-10001-1003244939-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "360 Consulting GmbH",
-   "title": "Praxissemester Fachinformatik (m/ w/ d) - München",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003244939-S",
-   "published": "2026-06-17",
-   "start": "2026-11-02",
-   "match": [
-    "fach",
-    "praktikum",
-    "umschulung",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-10001-1001592807-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "360 Consulting GmbH",
-   "title": "Praktikum Fachinformatiker für Anwendungsentwicklung (m/ w/ d) - München",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001592807-S",
-   "published": "2025-07-16",
-   "start": "2026-12-04",
-   "match": [
-    "fach",
-    "praktikum",
-    "umschulung",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-10001-1000828820-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "360 Consulting GmbH",
-   "title": "Praktikum als Fachinformatiker Fachrichtung Daten- und Prozessanalyse (m/ w/ d) in München",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000828820-S",
-   "published": "2025-03-05",
-   "start": "2026-12-04",
-   "match": [
-    "fach",
-    "praktikum",
-    "umschulung",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "personio-idealworks-2863187",
-   "source": "Karriereseite Idealworks",
-   "sourceKey": "Personio Idealworks",
-   "company": "Idealworks",
-   "title": "Praktikum Data Analytics (m/w/d)",
-   "location": "München",
-   "url": "https://idealworks.jobs.personio.de/job/2863187",
-   "published": "2026-10-27",
-   "start": "",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-20506-3117-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "ED. ZÜBLIN AG",
-   "title": "Praktikant:in (m/w/d) im Bereich KI Anwendungen im Angebotsprozess",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-3117-S",
-   "published": "2026-12-02",
-   "start": "2026-12-09",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-20208-f88d40297323e2ee39d-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "CHECK24 Services Personal GmbH",
-   "title": "Praktikant (m/w/d) Media-Management & KI-Automatisierung / Media",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-f88d40297323e2ee39d-S",
-   "published": "2026-11-21",
-   "start": "2026-12-10",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-20208-77d4ec45a4ff83707fb-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "CHECK24 Services Personal GmbH",
-   "title": "Praktikant (m/w/d) Social Media & Marketing Analytics / Media",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-77d4ec45a4ff83707fb-S",
-   "published": "2026-11-25",
-   "start": "2026-12-10",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-15794-469944_48992-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "Deloitte GmbH",
-   "title": "Praktikant AI & Data Strategy (m/w/d)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-469944_48992-1-S",
-   "published": "2025-10-23",
-   "start": "2026-11-19",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-15548-1468349-3-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "EY GmbH & Co. KG WPG",
-   "title": "Praktikant Strategie- und Transaktionsprojekte im Treasury - FAAS (w/m/d)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1468349-3-S",
-   "published": "2026-09-08",
-   "start": "2026-11-25",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-15548-1436060-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "EY Tax GmbH Steuerberatungsgesellschaft",
-   "title": "Praktikum Steuerberatung - Real Estate (w/m/d)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1436060-1-S",
-   "published": "2025-06-25",
-   "start": "2026-11-24",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-15548-1433746-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "EY GmbH & Co. KG WPG",
-   "title": "Praktikant IT-Beratung/Prüfung Schwerpunkt Banken oder Versicherungen (Financial Services) (w/m/d)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1433746-1-S",
-   "published": "2025-06-18",
-   "start": "2026-12-09",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-13635-5722f889_JB5307048-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "Vantis",
-   "title": "Intern Operatives Controlling & Data (m/w/d)",
-   "location": "München",
-   "url": "https://www.jobexport.de/job/5307048.html?exp=81&cid=5722f889-6dfb-4841-816d-4e2b275d8981",
-   "published": "2026-12-08",
-   "start": "2026-12-08",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-13635-2292a758_JB5303470-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "ValueNet Group",
-   "title": "Praktikant (all genders) Datamanagement – Fokus Social Selling",
-   "location": "München",
-   "url": "https://www.jobexport.de/job/5303470.html?exp=81&cid=2292a758-a5ea-42e3-9ac8-c4d2988759a2",
-   "published": "2026-12-07",
-   "start": "2026-12-07",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-13635-0cce5faa_JB5303468-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "ValueNet Group",
-   "title": "Praktikant (all genders) Social Selling, Data & CRM – Gestalte die Digitalisierung unseres Vertriebs",
-   "location": "München",
-   "url": "https://www.jobexport.de/job/5303468.html?exp=81&cid=0cce5faa-3b0e-4d0e-a7f8-8a87715afea5",
-   "published": "2026-12-07",
-   "start": "2026-12-07",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12951-27f8a136-7efe-42bd--S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "MTU Aero Engines AG",
-   "title": "Praktikum Digitalisierung & Prozessmanagement SAP AI (all genders)",
-   "location": "München",
-   "url": "https://www.heyjobs.co/de-de/jobs/27f8a136-7efe-42bd-9cfa-4d91b6306705?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse",
-   "published": "2026-10-09",
-   "start": "2026-11-30",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1662554-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Digitalisierung und Prozessautomatisierung in der Fahrzeugentwicklung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662554-1-S",
-   "published": "2026-12-09",
-   "start": "2027-01-18",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1662550-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Data Analytics und Customer Insights in der Fahrzeugentwicklung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662550-1-S",
-   "published": "2026-12-09",
-   "start": "2027-01-18",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1662542-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Masterand Benchmark-Methodik für AI Mechanical Engineering (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662542-1-S",
-   "published": "2026-12-09",
-   "start": "2027-01-18",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1662539-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Strukturierung von Engineering-Daten für KI (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662539-1-S",
-   "published": "2026-12-09",
-   "start": "2027-01-18",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1662146-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Prozessoptimierung in der Fahrzeugendmontage (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662146-1-S",
-   "published": "2026-12-08",
-   "start": "2027-01-11",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1662144-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Intern AI-Based Context Engineering and Intelligent Mobility (f/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662144-1-S",
-   "published": "2026-12-09",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1662143-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Performance Data & Analytics im internationalen Vertrieb (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662143-1-S",
-   "published": "2026-12-08",
-   "start": "2027-03-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1661647-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant KI-gestützte Softwareentwicklung und GitHub Copilot bei BMW (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1661647-1-S",
-   "published": "2026-12-07",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1661553-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Entwicklung Doppelkupplungsgetriebe und Datenanalyse (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1661553-1-S",
-   "published": "2026-12-07",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1661551-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Masterand Entwicklung Fahrerlebnis und Machine Learning (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1661551-1-S",
-   "published": "2026-12-07",
-   "start": "2027-01-11",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1661219-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Intern Artificial Intelligence and Multi-Agent Systems (f/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1661219-1-S",
-   "published": "2026-12-04",
-   "start": "2027-01-11",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1660741-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Data Analytics & Financial Steering (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1660741-1-S",
-   "published": "2026-12-03",
-   "start": "2027-03-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1660288-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant AI-gestützte Anforderungsanalyse Shop Floor (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1660288-1-S",
-   "published": "2026-12-02",
-   "start": "2027-01-11",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1660279-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant IT Programm- und Netzwerkplanung Analytics & AI (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1660279-1-S",
-   "published": "2026-12-02",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1659837-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Entwicklung von KI-Assistenten für die Konstruktion (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1659837-1-S",
-   "published": "2026-12-01",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1659207-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Digitalisierung und IT-Anwendungen in der Hardwarebudgetplanung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1659207-1-S",
-   "published": "2026-11-30",
-   "start": "2027-01-04",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1658870-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant GenAI, Digitalisierung und KI-Agenten (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1658870-1-S",
-   "published": "2026-11-27",
-   "start": "2027-03-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1658425-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Data Analytics und Prozessoptimierung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1658425-1-S",
-   "published": "2026-11-26",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1657975-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Studienabschlussarbeit im Bereich Digitalisierung, KI & Projektmanagement (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657975-1-S",
-   "published": "2026-11-26",
-   "start": "2027-01-18",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1657973-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Künstliche Intelligenz und Datenmanagement (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657973-1-S",
-   "published": "2026-11-26",
-   "start": "2027-03-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1657971-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Distributionslogistik und Fahrzeugtransporte (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657971-1-S",
-   "published": "2026-11-26",
-   "start": "2027-02-01",
-   "match": [
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1657969-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Distributionslogistik und Kostensteuerung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657969-1-S",
-   "published": "2026-11-26",
-   "start": "2027-02-15",
-   "match": [
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1657055-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Automatisierung, Data Analytics & AI im Finance (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657055-1-S",
-   "published": "2026-11-23",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1657050-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant automatisierte Fahrfunktionen - Human Factors & Datenanalyse (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657050-1-S",
-   "published": "2026-11-23",
-   "start": "2027-01-11",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1656858-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Künstliche Intelligenz und Agentic AI im Qualitätsmanagement (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1656858-1-S",
-   "published": "2026-11-23",
-   "start": "2027-01-11",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1656856-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Feldanalyse und Analyse Special Cases in Werkstoff- und Verfahrensanalytik (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1656856-1-S",
-   "published": "2026-11-23",
-   "start": "2027-03-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1656297-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Change Management, Digitalisierung & Künstliche Intelligenz (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1656297-1-S",
-   "published": "2026-11-20",
-   "start": "2027-03-15",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1656295-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Digitale Transformation und Enablement (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1656295-1-S",
-   "published": "2026-11-20",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1656290-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Recruitingprozesse & Digitalisierung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1656290-1-S",
-   "published": "2026-11-23",
-   "start": "2027-02-15",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1656286-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant KI-basierte Aerodynamiksimulation (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1656286-1-S",
-   "published": "2026-11-23",
-   "start": "2027-01-11",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1656285-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Digitalisierung & IT im Qualitätsmanagement (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1656285-1-S",
-   "published": "2026-11-23",
-   "start": "2027-01-11",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1655936-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Organisationsentwicklung und Prozessmanagement (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1655936-1-S",
-   "published": "2026-11-19",
-   "start": "2027-03-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1655457-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikum Artificial Intelligence & Agentic AI im Produktionssystem (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1655457-1-S",
-   "published": "2026-11-19",
-   "start": "2027-01-11",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1655450-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Organisationsentwicklung und Prozessmanagement (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1655450-1-S",
-   "published": "2026-11-18",
-   "start": "2027-03-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1655444-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Transportlogistik, Transport- und Netzwerkplanung Europa (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1655444-1-S",
-   "published": "2026-11-18",
-   "start": "2027-02-15",
-   "match": [
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1654362-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Produktnachhaltigkeit und Ökobilanz (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1654362-1-S",
-   "published": "2026-11-16",
-   "start": "2027-01-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1654358-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Anlaufsteuerung Prototypen (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1654358-1-S",
-   "published": "2026-11-16",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1654357-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Agentische KI in der mechanischen Fertigung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1654357-1-S",
-   "published": "2026-11-16",
-   "start": "2027-01-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1654005-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant KI- und AI-Strategie in der Fahrzeugentwicklung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1654005-1-S",
-   "published": "2026-11-13",
-   "start": "2026-12-07",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1654000-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Logistikplanung für die Innenausstattung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1654000-1-S",
-   "published": "2026-11-13",
-   "start": "2027-01-01",
-   "match": [
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1653999-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Digitale Prozessentwicklung mit Microsoft Power Platform (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1653999-1-S",
-   "published": "2026-11-13",
-   "start": "2026-12-07",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1652198-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Anforderungs- & Änderungsmanagement Entwicklungsprozesse Hochvoltspeicher (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652198-1-S",
-   "published": "2026-11-10",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1652197-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Qualitätsmanagement Fahrzeugdistribution KI und Analytics (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652197-1-S",
-   "published": "2026-11-09",
-   "start": "2027-03-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1652100-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant KI Strategie (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652100-1-S",
-   "published": "2026-11-09",
-   "start": "2026-12-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1652099-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Softwareentwicklung AI Strategy (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652099-1-S",
-   "published": "2026-11-09",
-   "start": "2026-12-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1652098-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Softwareentwicklung AI Strategy (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652098-1-S",
-   "published": "2026-11-09",
-   "start": "2026-12-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1652090-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Data Driven Corporate Strategy (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652090-1-S",
-   "published": "2026-11-09",
-   "start": "2027-01-04",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1651726-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Digitalisierung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1651726-1-S",
-   "published": "2026-11-06",
-   "start": "2026-12-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1649309-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Fahrzeugfunktionen und Datenanalyse (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1649309-1-S",
-   "published": "2026-11-02",
-   "start": "2026-12-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1648895-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Digitalisierung und Agentic AI in der Produktion (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1648895-1-S",
-   "published": "2026-10-30",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1648893-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Robotik und Logistiksimulation (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1648893-1-S",
-   "published": "2026-10-30",
-   "start": "2026-12-01",
-   "match": [
-    "profil",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1647921-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant GenAI-Algorithmen für Fahrzeugfunktionen (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1647921-1-S",
-   "published": "2026-10-28",
-   "start": "2026-12-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1647920-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant GenAI-Algorithmen für Fahrzeugfunktionen (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1647920-1-S",
-   "published": "2026-10-28",
-   "start": "2026-11-23",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1647911-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Master Thesis Multi-Fidelity Test Optimization (f/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1647911-1-S",
-   "published": "2026-10-28",
-   "start": "2026-11-23",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1647894-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Produktnachhaltigkeit & Ökobilanz (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1647894-1-S",
-   "published": "2026-10-27",
-   "start": "2026-11-30",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1647889-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Intern Integration of AI Agents in Vehicle Systems (f/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1647889-1-S",
-   "published": "2026-10-28",
-   "start": "2026-11-23",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1647886-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Intern AI-Based Context Engineering (f/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1647886-1-S",
-   "published": "2026-10-27",
-   "start": "2026-11-23",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1647881-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Digitale Transformation und Enablement (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1647881-1-S",
-   "published": "2026-10-28",
-   "start": "2027-01-18",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1646055-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Verbindungstechnologien HV-Bordnetzentwicklung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1646055-1-S",
-   "published": "2026-10-22",
-   "start": "2026-12-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1645602-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Thesis Driving Scenario Quality Assessment (f/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1645602-1-S",
-   "published": "2026-10-22",
-   "start": "2026-11-23",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1645596-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Optimierungsalgorithmen und KI-Agenten für die Fahrwerksauslegung (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1645596-1-S",
-   "published": "2026-10-21",
-   "start": "2026-11-23",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1643518-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Intern Generative AI for Vehicle Design (f/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1643518-1-S",
-   "published": "2026-10-14",
-   "start": "2026-11-16",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1643512-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Master Thesis Quantum Generative Modelling",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1643512-1-S",
-   "published": "2026-10-15",
-   "start": "2026-11-16",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1643502-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Halbleiter Strategie und Datenanalyse (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1643502-1-S",
-   "published": "2026-10-14",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1643479-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Intern Robot Learning for Assembly Automation (f/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1643479-1-S",
-   "published": "2026-10-15",
-   "start": "2026-11-16",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12462-1642009-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BMW AG",
-   "title": "Praktikant Fahrzeugsicherheit mit Schwerpunkt Datenanalyse und Künstliche Intelligenz (w/m/x)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1642009-1-S",
-   "published": "2026-10-12",
-   "start": "2026-11-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12117-YF-52789-YF-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "IPPEN.MEDIA",
-   "title": "Volontär Datenjournalismus, Fokus Wahlen (m/w/d)",
-   "location": "München",
-   "url": "https://www.yourfirm.de/job/detail/YF-52789/?utm_source=bundesagentur&utm_medium=unpaid-partner&utm_campaign=000",
-   "published": "2026-12-07",
-   "start": "2026-12-07",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-11858-SDE-136718-STA-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "Vereinigung Integrations-Förderung e. V.",
-   "title": "Praktikum Bereich Digitalisierung, Kommunikation (m/w/d)",
-   "location": "München",
-   "url": "https://www.stellenanzeigen.de/job/detail/SDE-136718/?utm_source=bundesagentur&utm_medium=unpaid-partner&utm_campaign=000",
-   "published": "2026-11-27",
-   "start": "2026-11-27",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-10001-1004092035-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "HOLISTIC42 GmbH",
-   "title": "Wirtschaftsinformatiker (m/w/d) im Bereich Business Analyse für den Berufseinstieg",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092035-S",
-   "published": "2026-12-01",
-   "start": "2027-02-01",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-10001-1004058268-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "BearingPoint  GmbH",
-   "title": "Praktikant / Werkstudent Digitalisierung und Innovation Public Services (m/w/d)",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004058268-S",
-   "published": "2026-11-23",
-   "start": "2026-11-23",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-10001-1004005945-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "Apple Technology Engineering B.V. & Co. KG",
-   "title": "Analog Design Automation and Functional Verification Intern (m/f/d) #200686117",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004005945-S",
-   "published": "2026-11-12",
-   "start": "2026-11-12",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-10001-1003396765-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "360 Consulting GmbH",
-   "title": "Praktikum Informatik (m/ w/ d) - München",
-   "location": "München",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003396765-S",
-   "published": "2026-07-16",
-   "start": "2026-11-02",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-14340-498698431-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "DHL AG Zentrale",
-   "title": "Praktikant (m/w/d) Digitalisierung & Automatisierung HR-Prozesse",
-   "location": "Germering, Oberbayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14340-498698431-S",
-   "published": "2026-11-24",
-   "start": "2026-11-25",
-   "match": [
-    "fach",
-    "praktikum"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-13892-3150828_4097208-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "EagleBurgmann Germany GmbH & Co. KG",
-   "title": "Werkstudent / Praktikant - PowerPlatforms & Process Optimization (w/m/d)",
-   "location": "Eurasburg bei Wolfratshausen",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13892-3150828_4097208-S",
-   "published": "2026-11-04",
-   "start": "2026-12-01",
-   "match": [
-    "fach",
-    "praktikum"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-13348-1659066-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "Deutsche Lufthansa AG",
-   "title": "Praktikum im Bereich Prozess- und Providermanagement",
-   "location": "Freising, Oberbayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1659066-1-S",
-   "published": "2026-11-30",
-   "start": "2026-12-01",
-   "match": [
-    "fach",
-    "praktikum"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-13348-1657025-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "Deutsche Lufthansa AG",
-   "title": "Praktikum im Bereich Strategische Projekte",
-   "location": "Freising, Oberbayern",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1657025-1-S",
-   "published": "2026-11-23",
-   "start": "2026-11-24",
-   "match": [
-    "profil",
-    "praktikum"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-12874-1654318-1-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "Infineon Technologies AG",
-   "title": "Gruppenpraktikum Technik (f/m/div) - März 2027 HRC1888000",
-   "location": "Neubiberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12874-1654318-1-S",
-   "published": "2026-11-16",
-   "start": "2027-03-15",
-   "match": [
-    "fach",
-    "praktikum"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "ba-10001-1004005799-S",
-   "source": "Arbeitsagentur",
-   "sourceKey": "Arbeitsagentur",
-   "company": "Apple Technology Engineering B.V. & Co. KG",
-   "title": "Internship - Software Engineering - AI-Augmented Static Code Analysis (m/f/d) #200687209",
-   "location": "Neubiberg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004005799-S",
-   "published": "2026-11-12",
-   "start": "2026-11-12",
-   "match": [
-    "fach",
-    "praktikum"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
+   "active": false
   },
   {
    "id": "gh-isaraerospace-4715001101",
