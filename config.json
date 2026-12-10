@@ -1,38 +1,76 @@
 {
+  "zielzeitraum": {
+    "von": "2027-06-07",
+    "bis": "2028-02-01"
+  },
   "ort": "München",
   "umkreisKm": 40,
-  "arbeitsagentur": {
-    "suchbegriffe": [
-      "Daten",
-      "Data",
-      "Datenanalyse",
-      "Prozess",
-      "Business Intelligence",
-      "Informatik",
-      "Fachinformatiker",
-      "GIS",
-      "Geoinformatik",
-      "Python",
-      "SQL",
-      "Digitalisierung"
+  "suchbegriffe": [
+    "Praktikum Datenanalyse",
+    "Praktikum Data Analytics",
+    "Praktikum Business Intelligence",
+    "Praktikum Prozessanalyse",
+    "Praktikum Process Mining",
+    "Praktikum Data Engineering",
+    "Praktikum Data Science",
+    "Praktikum GIS",
+    "Praktikum Geoinformatik",
+    "Praktikum Fernerkundung",
+    "Pflichtpraktikum Fachinformatiker",
+    "Data Analyst Intern",
+    "Business Intelligence Internship",
+    "Geospatial Intern",
+    "Data Engineering Intern",
+    "Process Mining Intern"
+  ],
+  "quellen": {
+    "adzuna": {
+      "aktiv": true,
+      "land": "de",
+      "maxTageAlt": 60
+    },
+    "arbeitsagentur": {
+      "aktiv": false,
+      "endpunkt": "",
+      "hinweis": "Nur mit offiziell freigegebenem Zugang und geklärter Nutzung aktivieren. Dann endpunkt eintragen und BA_API_KEY als Secret setzen."
+    },
+    "greenhouse": [
+      {
+        "firma": "NavVis",
+        "token": "navvis",
+        "host": "boards-api.greenhouse.io"
+      },
+      {
+        "firma": "Isar Aerospace",
+        "token": "isaraerospace",
+        "host": "boards-api.greenhouse.io"
+      },
+      {
+        "firma": "Celonis",
+        "token": "celonis",
+        "host": "boards-api.greenhouse.io"
+      }
+    ],
+    "ashby": [],
+    "personio": [
+      {
+        "firma": "Idealworks",
+        "slug": "idealworks"
+      },
+      {
+        "firma": "OroraTech",
+        "slug": "ororatech"
+      },
+      {
+        "firma": "MaibornWolff",
+        "slug": "maibornwolff"
+      },
+      {
+        "firma": "Voltaro",
+        "slug": "voltaro"
+      }
     ]
   },
-  "greenhouse": [
-    {
-      "firma": "NavVis",
-      "token": "navvis"
-    },
-    {
-      "firma": "Isar Aerospace",
-      "token": "isaraerospace"
-    }
-  ],
-  "personio": [
-    {
-      "firma": "Idealworks",
-      "slug": "idealworks"
-    }
-  ],
   "praktikumWoerter": [
     "praktik",
     "intern\\b",
@@ -85,57 +123,121 @@
     "hallbergmoos",
     "erding"
   ],
-  "kriterien": {
-    "fach": [
-      "daten",
-      "data",
-      "analys",
-      "analyt",
-      "prozess",
-      "process",
+  "themen": {
+    "Datenanalyse": [
+      "daten ?analys",
+      "data analy",
+      "analytics",
+      "datenauswertung",
+      "reporting"
+    ],
+    "Prozessanalyse": [
+      "prozessanalys",
+      "prozessoptimier",
+      "prozessmanagement",
+      "prozessautomatisier",
+      "geschäftsprozess",
+      "process (?:optimi|analy|management|automation|improvement)"
+    ],
+    "Process Mining": [
+      "process mining",
+      "prozess-? ?mining"
+    ],
+    "Business Intelligence": [
       "business intelligence",
-      " bi ",
-      "reporting",
-      "dashboard",
-      "sql",
-      "python",
-      "informatik",
-      "digitalisierung",
-      "automatisierung",
-      "automation",
+      "\\bbi\\b",
       "power bi",
       "tableau",
-      "etl",
-      "datenbank",
-      "database",
-      "fachinformatiker"
+      "qlik",
+      "dashboard"
     ],
-    "profil": [
-      "gis",
-      "geo",
-      "karto",
-      "fernerkundung",
+    "Data Engineering": [
+      "data engineer",
+      "datenpipeline",
+      "data pipeline",
+      "\\betl\\b",
+      "\\belt\\b",
+      "data platform",
+      "datenplattform",
+      "\\bdbt\\b"
+    ],
+    "Data Science": [
+      "data scien",
+      "machine learning",
+      "maschinelles lernen",
+      "\\bki\\b",
+      "künstliche intelligenz",
+      "\\bai\\b"
+    ],
+    "GIS und Geo-IT": [
+      "\\bgis\\b",
+      "geodat",
+      "geoinformat",
+      "geospatial",
+      "geo-it",
+      "webgis",
+      "arcgis",
+      "qgis",
+      "geograph",
+      "geografi"
+    ],
+    "Fernerkundung": [
+      "fernerkund",
       "remote sensing",
-      "mapping",
       "satellit",
-      "vermessung",
+      "earth observation",
+      "erdbeobacht",
+      "luftbild"
+    ]
+  },
+  "kenntnisse": {
+    "Python": [
+      "python"
+    ],
+    "SQL": [
+      "\\bsql\\b",
+      "postgres",
+      "mysql"
+    ],
+    "Datenbanken": [
+      "datenbank",
+      "database"
+    ],
+    "Webentwicklung": [
       "webentwicklung",
       "web development",
       "frontend",
+      "front-end",
       "react",
       "javascript",
-      "typescript"
+      "typescript",
+      "angular"
     ],
+    "Kartografie": [
+      "kartograf",
+      "kartograph",
+      "cartograph"
+    ]
+  },
+  "zulassung": {
     "umschulung": [
       "umschul",
+      "umschüler",
       "fachinformatiker",
-      "ihk",
-      "daten- und prozessanalyse"
+      "ihk-prüfung",
+      "ausbildung oder umschulung"
     ],
-    "muenchen": [
-      "münchen",
-      "munich",
-      "muenchen"
+    "studium": [
+      "immatrikul",
+      "eingeschrieben",
+      "enrolled",
+      "currently (?:studying|pursuing)",
+      "laufende[sn]? studium",
+      "studierende",
+      "im rahmen (?:deines|ihres|des) studiums",
+      "university student",
+      "studium der",
+      "student of"
     ]
   },
   "aufbewahrenTage": 45

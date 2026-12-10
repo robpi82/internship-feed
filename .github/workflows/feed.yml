@@ -29,6 +29,10 @@ jobs:
       - name: Stellen sammeln
         id: collect
         run: python feed.py
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          BA_API_KEY: ${{ secrets.BA_API_KEY }}
       - name: Feed speichern
         if: success() || steps.collect.outcome == 'failure'
         run: |

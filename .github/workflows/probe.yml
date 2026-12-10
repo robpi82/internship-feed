@@ -1,10 +1,7 @@
 name: Quellen prüfen
 
 on:
-  workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [probe.py]
+  workflow_dispatch:   # manuell: Actions → Quellen prüfen → Run workflow
 
 permissions:
   contents: write
