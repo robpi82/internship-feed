@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-10T12:18:22+00:00",
+ "generated": "2026-12-11T22:00:40+00:00",
  "zielzeitraum": {
   "von": "2027-06-07",
   "bis": "2028-02-01"
@@ -13,7 +13,7 @@
    "ok": false,
    "count": 0,
    "error": "Nicht eingerichtet: ADZUNA_APP_ID und ADZUNA_APP_KEY fehlen.",
-   "checkedAt": "2026-12-10",
+   "checkedAt": "2026-12-11",
    "lastSuccess": "",
    "new": 0
   },
@@ -25,7 +25,7 @@
    "count": 0,
    "disabled": true,
    "error": "Deaktiviert: Nur mit offiziell freigegebenem Zugang und geklärter Nutzung einschalten.",
-   "checkedAt": "2026-12-10",
+   "checkedAt": "2026-12-11",
    "lastSuccess": "",
    "new": 0
   },
@@ -34,9 +34,9 @@
    "kind": "greenhouse",
    "configured": true,
    "ok": true,
-   "count": 25,
-   "checkedAt": "2026-12-10",
-   "lastSuccess": "2026-12-10",
+   "count": 28,
+   "checkedAt": "2026-12-11",
+   "lastSuccess": "2026-12-11",
    "new": 0,
    "relevant": 0
   },
@@ -45,10 +45,10 @@
    "kind": "greenhouse",
    "configured": true,
    "ok": true,
-   "count": 141,
-   "checkedAt": "2026-12-10",
-   "lastSuccess": "2026-12-10",
-   "new": 1,
+   "count": 149,
+   "checkedAt": "2026-12-11",
+   "lastSuccess": "2026-12-11",
+   "new": 0,
    "relevant": 1
   },
   {
@@ -56,21 +56,21 @@
    "kind": "greenhouse",
    "configured": true,
    "ok": true,
-   "count": 244,
-   "checkedAt": "2026-12-10",
-   "lastSuccess": "2026-12-10",
-   "new": 1,
-   "relevant": 1
+   "count": 249,
+   "checkedAt": "2026-12-11",
+   "lastSuccess": "2026-12-11",
+   "new": 0,
+   "relevant": 0
   },
   {
    "name": "Greenhouse Capgemini",
    "kind": "greenhouse",
    "configured": true,
    "ok": true,
-   "count": 127,
-   "checkedAt": "2026-12-10",
-   "lastSuccess": "2026-12-10",
-   "new": 2,
+   "count": 110,
+   "checkedAt": "2026-12-11",
+   "lastSuccess": "2026-12-11",
+   "new": 0,
    "relevant": 2
   },
   {
@@ -79,9 +79,9 @@
    "configured": true,
    "ok": true,
    "count": 11,
-   "checkedAt": "2026-12-10",
-   "lastSuccess": "2026-12-10",
-   "new": 1,
+   "checkedAt": "2026-12-11",
+   "lastSuccess": "2026-12-11",
+   "new": 0,
    "relevant": 1
   },
   {
@@ -90,8 +90,8 @@
    "configured": true,
    "ok": true,
    "count": 0,
-   "checkedAt": "2026-12-10",
-   "lastSuccess": "2026-12-10",
+   "checkedAt": "2026-12-11",
+   "lastSuccess": "2026-12-11",
    "new": 0,
    "relevant": 0
   },
@@ -101,8 +101,8 @@
    "configured": true,
    "ok": true,
    "count": 0,
-   "checkedAt": "2026-12-10",
-   "lastSuccess": "2026-12-10",
+   "checkedAt": "2026-12-11",
+   "lastSuccess": "2026-12-11",
    "new": 0,
    "relevant": 0
   },
@@ -114,7 +114,7 @@
    "count": 0,
    "error": "Kein öffentlicher Feed gefunden (404).",
    "detail": "HTTPError: HTTP Error 404: Not Found",
-   "checkedAt": "2026-12-10",
+   "checkedAt": "2026-12-11",
    "lastSuccess": "",
    "new": 0
   }
@@ -160,46 +160,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "gh-celonis-8156989003",
-   "company": "Celonis",
-   "role": "Intern Strategic Program Management",
-   "location": "Munich, Germany",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003",
-   "deadline": "",
-   "start": "",
-   "duration": "24 Wochen",
-   "published": "2026-11-03",
-   "source": "Greenhouse Celonis",
-   "sourceId": "8156989003",
-   "sources": [
-    {
-     "source": "Greenhouse Celonis",
-     "sourceName": "Greenhouse Celonis",
-     "sourceId": "8156989003",
-     "url": "https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003"
-    }
-   ],
-   "topics": [
-    "Datenanalyse",
-    "Process Mining",
-    "Data Science"
-   ],
-   "skills": [],
-   "admission": "studium",
-   "period": "klaeren",
-   "periodNote": "Beginn nicht angegeben.",
-   "reason": "Thema: Datenanalyse, Process Mining, Data Science; in München.",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "active": true
   },
   {
@@ -241,7 +202,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "active": true
   },
   {
@@ -280,7 +241,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "active": true
   },
   {
@@ -316,8 +277,47 @@
     "praktikum"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "active": true
+  },
+  {
+   "id": "gh-celonis-8156989003",
+   "company": "Celonis",
+   "role": "Intern Strategic Program Management",
+   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003",
+   "deadline": "",
+   "start": "",
+   "duration": "24 Wochen",
+   "published": "2026-11-03",
+   "source": "Greenhouse Celonis",
+   "sourceId": "8156989003",
+   "sources": [
+    {
+     "source": "Greenhouse Celonis",
+     "sourceName": "Greenhouse Celonis",
+     "sourceId": "8156989003",
+     "url": "https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003"
+    }
+   ],
+   "topics": [
+    "Datenanalyse",
+    "Process Mining",
+    "Data Science"
+   ],
+   "skills": [],
+   "admission": "studium",
+   "period": "klaeren",
+   "periodNote": "Beginn nicht angegeben.",
+   "reason": "Thema: Datenanalyse, Process Mining, Data Science; in München.",
+   "match": [
+    "fach",
+    "praktikum",
+    "muenchen"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10",
+   "active": false
   }
  ]
 }
