@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-14T22:46:10+00:00",
+ "generated": "2026-12-16T01:16:30+00:00",
  "zielzeitraum": {
   "von": "2027-06-07",
   "bis": "2028-02-01"
@@ -13,7 +13,7 @@
    "ok": false,
    "count": 0,
    "error": "Nicht eingerichtet: ADZUNA_APP_ID und ADZUNA_APP_KEY fehlen.",
-   "checkedAt": "2026-12-14",
+   "checkedAt": "2026-12-16",
    "lastSuccess": "",
    "new": 0
   },
@@ -25,7 +25,7 @@
    "count": 0,
    "disabled": true,
    "error": "Deaktiviert: Nur mit offiziell freigegebenem Zugang und geklärter Nutzung einschalten.",
-   "checkedAt": "2026-12-14",
+   "checkedAt": "2026-12-16",
    "lastSuccess": "",
    "new": 0
   },
@@ -34,9 +34,9 @@
    "kind": "greenhouse",
    "configured": true,
    "ok": true,
-   "count": 28,
-   "checkedAt": "2026-12-14",
-   "lastSuccess": "2026-12-14",
+   "count": 30,
+   "checkedAt": "2026-12-16",
+   "lastSuccess": "2026-12-16",
    "new": 0,
    "relevant": 0
   },
@@ -45,9 +45,9 @@
    "kind": "greenhouse",
    "configured": true,
    "ok": true,
-   "count": 150,
-   "checkedAt": "2026-12-14",
-   "lastSuccess": "2026-12-14",
+   "count": 152,
+   "checkedAt": "2026-12-16",
+   "lastSuccess": "2026-12-16",
    "new": 0,
    "relevant": 1
   },
@@ -56,9 +56,9 @@
    "kind": "greenhouse",
    "configured": true,
    "ok": true,
-   "count": 250,
-   "checkedAt": "2026-12-14",
-   "lastSuccess": "2026-12-14",
+   "count": 247,
+   "checkedAt": "2026-12-16",
+   "lastSuccess": "2026-12-16",
    "new": 0,
    "relevant": 0
   },
@@ -67,11 +67,11 @@
    "kind": "greenhouse",
    "configured": true,
    "ok": true,
-   "count": 111,
-   "checkedAt": "2026-12-14",
-   "lastSuccess": "2026-12-14",
-   "new": 0,
-   "relevant": 2
+   "count": 112,
+   "checkedAt": "2026-12-16",
+   "lastSuccess": "2026-12-16",
+   "new": 1,
+   "relevant": 3
   },
   {
    "name": "Personio Idealworks",
@@ -79,8 +79,8 @@
    "configured": true,
    "ok": true,
    "count": 12,
-   "checkedAt": "2026-12-14",
-   "lastSuccess": "2026-12-14",
+   "checkedAt": "2026-12-16",
+   "lastSuccess": "2026-12-16",
    "new": 0,
    "relevant": 1
   },
@@ -90,8 +90,8 @@
    "configured": true,
    "ok": true,
    "count": 0,
-   "checkedAt": "2026-12-14",
-   "lastSuccess": "2026-12-14",
+   "checkedAt": "2026-12-16",
+   "lastSuccess": "2026-12-16",
    "new": 0,
    "relevant": 0
   },
@@ -101,8 +101,8 @@
    "configured": true,
    "ok": true,
    "count": 0,
-   "checkedAt": "2026-12-14",
-   "lastSuccess": "2026-12-14",
+   "checkedAt": "2026-12-16",
+   "lastSuccess": "2026-12-16",
    "new": 0,
    "relevant": 0
   },
@@ -114,12 +114,49 @@
    "count": 0,
    "error": "Kein öffentlicher Feed gefunden (404).",
    "detail": "HTTPError: HTTP Error 404: Not Found",
-   "checkedAt": "2026-12-14",
+   "checkedAt": "2026-12-16",
    "lastSuccess": "",
    "new": 0
   }
  ],
  "items": [
+  {
+   "id": "gh-capgemini-4103379101",
+   "company": "Capgemini",
+   "role": "Experience Design Intern",
+   "location": "München",
+   "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4103379101",
+   "deadline": "",
+   "start": "",
+   "duration": "",
+   "published": "2022-12-05",
+   "source": "Greenhouse Capgemini",
+   "sourceId": "4103379101",
+   "sources": [
+    {
+     "source": "Greenhouse Capgemini",
+     "sourceName": "Greenhouse Capgemini",
+     "sourceId": "4103379101",
+     "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4103379101"
+    }
+   ],
+   "topics": [
+    "Data Science"
+   ],
+   "skills": [],
+   "admission": "klaeren",
+   "period": "klaeren",
+   "periodNote": "Beginn und Dauer nicht angegeben.",
+   "reason": "Thema: Data Science; in München.",
+   "match": [
+    "fach",
+    "praktikum",
+    "muenchen"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "active": true
+  },
   {
    "id": "personio-idealworks-2863187",
    "company": "Idealworks",
@@ -160,7 +197,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-16",
    "active": true
   },
   {
@@ -202,7 +239,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-16",
    "active": true
   },
   {
@@ -241,7 +278,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-16",
    "active": true
   },
   {
@@ -277,7 +314,7 @@
     "praktikum"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-16",
    "active": true
   },
   {
