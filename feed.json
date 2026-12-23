@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-22T12:44:55+00:00",
+ "generated": "2026-12-23T12:23:06+00:00",
  "zielzeitraum": {
   "von": "2027-06-07",
   "bis": "2028-02-01"
@@ -13,7 +13,7 @@
    "ok": false,
    "count": 0,
    "error": "Nicht eingerichtet: ADZUNA_APP_ID und ADZUNA_APP_KEY fehlen.",
-   "checkedAt": "2026-12-22",
+   "checkedAt": "2026-12-23",
    "lastSuccess": "",
    "new": 0
   },
@@ -25,7 +25,7 @@
    "count": 0,
    "disabled": true,
    "error": "Deaktiviert: Nur mit offiziell freigegebenem Zugang und geklärter Nutzung einschalten.",
-   "checkedAt": "2026-12-22",
+   "checkedAt": "2026-12-23",
    "lastSuccess": "",
    "new": 0
   },
@@ -35,8 +35,8 @@
    "configured": true,
    "ok": true,
    "count": 31,
-   "checkedAt": "2026-12-22",
-   "lastSuccess": "2026-12-22",
+   "checkedAt": "2026-12-23",
+   "lastSuccess": "2026-12-23",
    "new": 0,
    "relevant": 0
   },
@@ -45,9 +45,9 @@
    "kind": "greenhouse",
    "configured": true,
    "ok": true,
-   "count": 166,
-   "checkedAt": "2026-12-22",
-   "lastSuccess": "2026-12-22",
+   "count": 175,
+   "checkedAt": "2026-12-23",
+   "lastSuccess": "2026-12-23",
    "new": 0,
    "relevant": 1
   },
@@ -56,9 +56,9 @@
    "kind": "greenhouse",
    "configured": true,
    "ok": true,
-   "count": 249,
-   "checkedAt": "2026-12-22",
-   "lastSuccess": "2026-12-22",
+   "count": 248,
+   "checkedAt": "2026-12-23",
+   "lastSuccess": "2026-12-23",
    "new": 0,
    "relevant": 0
   },
@@ -67,10 +67,10 @@
    "kind": "greenhouse",
    "configured": true,
    "ok": true,
-   "count": 115,
-   "checkedAt": "2026-12-22",
-   "lastSuccess": "2026-12-22",
-   "new": 0,
+   "count": 116,
+   "checkedAt": "2026-12-23",
+   "lastSuccess": "2026-12-23",
+   "new": 1,
    "relevant": 3
   },
   {
@@ -79,8 +79,8 @@
    "configured": true,
    "ok": true,
    "count": 11,
-   "checkedAt": "2026-12-22",
-   "lastSuccess": "2026-12-22",
+   "checkedAt": "2026-12-23",
+   "lastSuccess": "2026-12-23",
    "new": 0,
    "relevant": 1
   },
@@ -90,8 +90,8 @@
    "configured": true,
    "ok": true,
    "count": 0,
-   "checkedAt": "2026-12-22",
-   "lastSuccess": "2026-12-22",
+   "checkedAt": "2026-12-23",
+   "lastSuccess": "2026-12-23",
    "new": 0,
    "relevant": 0
   },
@@ -101,8 +101,8 @@
    "configured": true,
    "ok": true,
    "count": 0,
-   "checkedAt": "2026-12-22",
-   "lastSuccess": "2026-12-22",
+   "checkedAt": "2026-12-23",
+   "lastSuccess": "2026-12-23",
    "new": 0,
    "relevant": 0
   },
@@ -114,12 +114,50 @@
    "count": 0,
    "error": "Kein öffentlicher Feed gefunden (404).",
    "detail": "HTTPError: HTTP Error 404: Not Found",
-   "checkedAt": "2026-12-22",
+   "checkedAt": "2026-12-23",
    "lastSuccess": "",
    "new": 0
   }
  ],
  "items": [
+  {
+   "id": "gh-capgemini-4573921101",
+   "company": "Capgemini",
+   "role": "Praktikant CEO Office in der Strategie- und Managementberatung (w/m/d)",
+   "location": "Berlin, Frankfurt am Main, Hamburg, Köln, München, Stuttgart",
+   "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4573921101",
+   "deadline": "",
+   "start": "",
+   "duration": "6 Monate",
+   "published": "2025-04-16",
+   "source": "Greenhouse Capgemini",
+   "sourceId": "4573921101",
+   "sources": [
+    {
+     "source": "Greenhouse Capgemini",
+     "sourceName": "Greenhouse Capgemini",
+     "sourceId": "4573921101",
+     "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4573921101"
+    }
+   ],
+   "topics": [
+    "Datenanalyse",
+    "Data Science"
+   ],
+   "skills": [],
+   "admission": "studium",
+   "period": "klaeren",
+   "periodNote": "Beginn nicht angegeben.",
+   "reason": "Thema: Datenanalyse, Data Science; in München.",
+   "match": [
+    "fach",
+    "praktikum",
+    "muenchen"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "active": true
+  },
   {
    "id": "gh-capgemini-4103379101",
    "company": "Capgemini",
@@ -154,7 +192,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "active": true
   },
   {
@@ -197,7 +235,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "active": true
   },
   {
@@ -239,46 +277,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-22",
-   "active": true
-  },
-  {
-   "id": "gh-capgemini-4103854101",
-   "company": "Capgemini",
-   "role": "Praktikant*in / Werkstudent*in in der Strategie- und Managementberatung (w/m/d)",
-   "location": "Berlin, Frankfurt am Main, Hamburg, Köln, München, Stuttgart",
-   "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4103854101",
-   "deadline": "",
-   "start": "",
-   "duration": "3–6 Monate",
-   "published": "2022-12-07",
-   "source": "Greenhouse Capgemini",
-   "sourceId": "4103854101",
-   "sources": [
-    {
-     "source": "Greenhouse Capgemini",
-     "sourceName": "Greenhouse Capgemini",
-     "sourceId": "4103854101",
-     "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4103854101"
-    }
-   ],
-   "topics": [
-    "Datenanalyse",
-    "Business Intelligence",
-    "Data Science"
-   ],
-   "skills": [],
-   "admission": "klaeren",
-   "period": "klaeren",
-   "periodNote": "Beginn nicht angegeben.",
-   "reason": "Thema: Datenanalyse, Business Intelligence, Data Science; in München.",
-   "match": [
-    "fach",
-    "praktikum",
-    "muenchen"
-   ],
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "active": true
   },
   {
@@ -314,7 +313,7 @@
     "praktikum"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "active": true
   },
   {
@@ -354,6 +353,45 @@
    ],
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-10",
+   "active": false
+  },
+  {
+   "id": "gh-capgemini-4103854101",
+   "company": "Capgemini",
+   "role": "Praktikant*in / Werkstudent*in in der Strategie- und Managementberatung (w/m/d)",
+   "location": "Berlin, Frankfurt am Main, Hamburg, Köln, München, Stuttgart",
+   "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4103854101",
+   "deadline": "",
+   "start": "",
+   "duration": "3–6 Monate",
+   "published": "2022-12-07",
+   "source": "Greenhouse Capgemini",
+   "sourceId": "4103854101",
+   "sources": [
+    {
+     "source": "Greenhouse Capgemini",
+     "sourceName": "Greenhouse Capgemini",
+     "sourceId": "4103854101",
+     "url": "https://job-boards.eu.greenhouse.io/capgeminideutschlandgmbh/jobs/4103854101"
+    }
+   ],
+   "topics": [
+    "Datenanalyse",
+    "Business Intelligence",
+    "Data Science"
+   ],
+   "skills": [],
+   "admission": "klaeren",
+   "period": "klaeren",
+   "periodNote": "Beginn nicht angegeben.",
+   "reason": "Thema: Datenanalyse, Business Intelligence, Data Science; in München.",
+   "match": [
+    "fach",
+    "praktikum",
+    "muenchen"
+   ],
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-22",
    "active": false
   }
  ]
