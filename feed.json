@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-24T12:32:03+00:00",
+ "generated": "2026-12-25T12:17:36+00:00",
  "zielzeitraum": {
   "von": "2027-06-07",
   "bis": "2028-02-01"
@@ -13,7 +13,7 @@
    "ok": false,
    "count": 0,
    "error": "Nicht eingerichtet: ADZUNA_APP_ID und ADZUNA_APP_KEY fehlen.",
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "lastSuccess": "",
    "new": 0
   },
@@ -25,7 +25,7 @@
    "count": 0,
    "disabled": true,
    "error": "Deaktiviert: Nur mit offiziell freigegebenem Zugang und geklärter Nutzung einschalten.",
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "lastSuccess": "",
    "new": 0
   },
@@ -35,8 +35,8 @@
    "configured": true,
    "ok": true,
    "count": 30,
-   "checkedAt": "2026-12-24",
-   "lastSuccess": "2026-12-24",
+   "checkedAt": "2026-12-25",
+   "lastSuccess": "2026-12-25",
    "new": 0,
    "relevant": 0
   },
@@ -46,8 +46,8 @@
    "configured": true,
    "ok": true,
    "count": 183,
-   "checkedAt": "2026-12-24",
-   "lastSuccess": "2026-12-24",
+   "checkedAt": "2026-12-25",
+   "lastSuccess": "2026-12-25",
    "new": 0,
    "relevant": 1
   },
@@ -57,8 +57,8 @@
    "configured": true,
    "ok": true,
    "count": 249,
-   "checkedAt": "2026-12-24",
-   "lastSuccess": "2026-12-24",
+   "checkedAt": "2026-12-25",
+   "lastSuccess": "2026-12-25",
    "new": 0,
    "relevant": 0
   },
@@ -68,8 +68,8 @@
    "configured": true,
    "ok": true,
    "count": 116,
-   "checkedAt": "2026-12-24",
-   "lastSuccess": "2026-12-24",
+   "checkedAt": "2026-12-25",
+   "lastSuccess": "2026-12-25",
    "new": 0,
    "relevant": 3
   },
@@ -79,8 +79,8 @@
    "configured": true,
    "ok": true,
    "count": 11,
-   "checkedAt": "2026-12-24",
-   "lastSuccess": "2026-12-24",
+   "checkedAt": "2026-12-25",
+   "lastSuccess": "2026-12-25",
    "new": 0,
    "relevant": 1
   },
@@ -90,8 +90,8 @@
    "configured": true,
    "ok": true,
    "count": 0,
-   "checkedAt": "2026-12-24",
-   "lastSuccess": "2026-12-24",
+   "checkedAt": "2026-12-25",
+   "lastSuccess": "2026-12-25",
    "new": 0,
    "relevant": 0
   },
@@ -101,8 +101,8 @@
    "configured": true,
    "ok": true,
    "count": 0,
-   "checkedAt": "2026-12-24",
-   "lastSuccess": "2026-12-24",
+   "checkedAt": "2026-12-25",
+   "lastSuccess": "2026-12-25",
    "new": 0,
    "relevant": 0
   },
@@ -114,7 +114,7 @@
    "count": 0,
    "error": "Kein öffentlicher Feed gefunden (404).",
    "detail": "HTTPError: HTTP Error 404: Not Found",
-   "checkedAt": "2026-12-24",
+   "checkedAt": "2026-12-25",
    "lastSuccess": "",
    "new": 0
   }
@@ -155,7 +155,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "active": true
   },
   {
@@ -192,7 +192,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "active": true
   },
   {
@@ -235,7 +235,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "active": true
   },
   {
@@ -277,7 +277,7 @@
     "muenchen"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "active": true
   },
   {
@@ -313,7 +313,7 @@
     "praktikum"
    ],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-24",
+   "lastSeen": "2026-12-25",
    "active": true
   },
   {
